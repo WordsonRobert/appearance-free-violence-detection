@@ -1,0 +1,118 @@
+{
+ "device": {
+  "mnv2_bilstm": "L4",
+  "x3d_s": "laptop",
+  "videomae_b": "laptop",
+  "stgcnpp": "laptop",
+  "ctrgcn": "L4"
+ },
+ "upper_bound_rates": [
+  "ctrgcn"
+ ],
+ "budget_now": "CU used \u2248 2.99 / 140 (2.1%); spendable before reserve: 130.01",
+ "cu_per_hour_L4": 1.94,
+ "scenarios": {
+  "all15": {
+   "protocols": 15,
+   "L4_h": 244.0,
+   "colab_cu": 473.4,
+   "laptop_gpu_h": 433.0,
+   "hours_per_model": {
+    "mnv2_bilstm": 79.0,
+    "x3d_s": 34.8,
+    "videomae_b": 155.9,
+    "stgcnpp": 242.4,
+    "ctrgcn": 165.0
+   },
+   "colab_cu_without": {
+    "mnv2_bilstm": 320.1,
+    "ctrgcn": 153.3
+   }
+  },
+  "all15+reuse": {
+   "protocols": 15,
+   "L4_h": 198.0,
+   "colab_cu": 384.0,
+   "laptop_gpu_h": 348.1,
+   "hours_per_model": {
+    "mnv2_bilstm": 65.8,
+    "x3d_s": 28.9,
+    "videomae_b": 124.9,
+    "stgcnpp": 194.2,
+    "ctrgcn": 132.2
+   },
+   "colab_cu_without": {
+    "mnv2_bilstm": 256.4,
+    "ctrgcn": 127.6
+   }
+  },
+  "rlvs5": {
+   "protocols": 10,
+   "L4_h": 187.8,
+   "colab_cu": 364.3,
+   "laptop_gpu_h": 329.2,
+   "hours_per_model": {
+    "mnv2_bilstm": 62.8,
+    "x3d_s": 27.6,
+    "videomae_b": 118.1,
+    "stgcnpp": 183.5,
+    "ctrgcn": 124.9
+   },
+   "colab_cu_without": {
+    "mnv2_bilstm": 242.4,
+    "ctrgcn": 122.0
+   }
+  },
+  "rlvs5+reuse": {
+   "protocols": 10,
+   "L4_h": 153.0,
+   "colab_cu": 296.8,
+   "laptop_gpu_h": 265.0,
+   "hours_per_model": {
+    "mnv2_bilstm": 52.8,
+    "x3d_s": 23.2,
+    "videomae_b": 94.7,
+    "stgcnpp": 147.1,
+    "ctrgcn": 100.2
+   },
+   "colab_cu_without": {
+    "mnv2_bilstm": 194.3,
+    "ctrgcn": 102.4
+   }
+  },
+  "core5": {
+   "protocols": 5,
+   "L4_h": 131.5,
+   "colab_cu": 255.2,
+   "laptop_gpu_h": 225.4,
+   "hours_per_model": {
+    "mnv2_bilstm": 46.6,
+    "x3d_s": 20.4,
+    "videomae_b": 80.2,
+    "stgcnpp": 124.7,
+    "ctrgcn": 84.9
+   },
+   "colab_cu_without": {
+    "mnv2_bilstm": 164.8,
+    "ctrgcn": 90.5
+   }
+  },
+  "core5+reuse": {
+   "protocols": 5,
+   "L4_h": 108.0,
+   "colab_cu": 209.5,
+   "laptop_gpu_h": 181.9,
+   "hours_per_model": {
+    "mnv2_bilstm": 39.8,
+    "x3d_s": 17.4,
+    "videomae_b": 64.4,
+    "stgcnpp": 100.1,
+    "ctrgcn": 68.1
+   },
+   "colab_cu_without": {
+    "mnv2_bilstm": 132.3,
+    "ctrgcn": 77.4
+   }
+  }
+ }
+}

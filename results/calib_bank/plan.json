@@ -1,0 +1,48 @@
+{
+ "window_s": 5.0,
+ "sap_minimum": 3000,
+ "per_dataset": {
+  "rwf2000": {
+   "clips": 783,
+   "windows": 783,
+   "median_duration_s": 5.0
+  },
+  "rlvs": {
+   "clips": 1000,
+   "windows": 1035,
+   "median_duration_s": 5.0
+  },
+  "hockey": {
+   "clips": 500,
+   "windows": 500,
+   "median_duration_s": 1.64
+  },
+  "scvd": {
+   "clips": 246,
+   "windows": 246,
+   "median_duration_s": 4.2
+  }
+ },
+ "per_lodo_target": {
+  "rwf2000": {
+   "windows": 1781,
+   "meets_sap_minimum": false,
+   "shortfall": 1219
+  },
+  "rlvs": {
+   "windows": 1529,
+   "meets_sap_minimum": false,
+   "shortfall": 1471
+  },
+  "hockey": {
+   "windows": 2064,
+   "meets_sap_minimum": false,
+   "shortfall": 936
+  },
+  "scvd": {
+   "windows": 2318,
+   "meets_sap_minimum": false,
+   "shortfall": 682
+  }
+ }
+}

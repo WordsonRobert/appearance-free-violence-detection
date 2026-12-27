@@ -1,0 +1,57 @@
+{
+ "label": "post hoc, exploratory (Family 4); after unblinding",
+ "n_per_dataset": 400,
+ "probe": "StandardScaler + LogisticRegression(C=1), 5-fold StratifiedGroupKFold over dedup groups",
+ "results": {
+  "cign3d_penult": {
+   "balanced_accuracy": 0.6487499999999999,
+   "chance": 0.25,
+   "auroc_macro_ovr": 0.8549963541666667,
+   "n": 1600,
+   "dim": 192
+  },
+  "pgL4_penult": {
+   "balanced_accuracy": 0.6375000000000001,
+   "chance": 0.25,
+   "auroc_macro_ovr": 0.852465625,
+   "n": 1600,
+   "dim": 128
+  },
+  "geom_input": {
+   "balanced_accuracy": 0.7649999999999999,
+   "chance": 0.25,
+   "auroc_macro_ovr": 0.9152755208333333,
+   "n": 1600,
+   "dim": 1492
+  },
+  "scene_pixels": {
+   "balanced_accuracy": 0.821875,
+   "chance": 0.25,
+   "auroc_macro_ovr": 0.9565575520833333,
+   "n": 1600,
+   "dim": 384
+  }
+ },
+ "models": {
+  "cign3d_penult": {
+   "run_id": "cign3d-L8-rwf-tune-9f6931de1d89",
+   "tcfg": "c3",
+   "seed": 0,
+   "device": "cuda",
+   "params_sha256": "89c5773fa927ed6c242d385a47b152a925c2d59d93137f9e59caa086c0106f41",
+   "val_repro_n_overlap": 44,
+   "val_repro_max_abs_diff": 1.4901161193847656e-07
+  },
+  "pgL4_penult": {
+   "run_id": "pg-L4-rwf-tune-31293dac2be4",
+   "tcfg": "c3",
+   "seed": 0,
+   "device": "cpu",
+   "params_sha256": "c2dbbfde1a79944f71124663e3ade8387412b2719c87521c419ad68252f196df",
+   "val_repro_n_overlap": 44,
+   "val_repro_max_abs_diff": 7.450580596923828e-07
+  }
+ },
+ "utility_source": "results/unblinded/confirmatory.json P2_primary",
+ "seconds": 311.2
+}

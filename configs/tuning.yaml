@@ -1,0 +1,23 @@
+# SAP §3 equal tuning budget: exactly 4 configurations per trained family, declared before any search.
+# Multipliers relative to the family default (c1). Selection: mean val AUROC over seeds 0-2 on the protocol's own
+# validation data only; ties -> c1.
+gnn:            # PersonGraphNet L1-L4, CIGN2D, NodeDeepSets, L0 (train_pg.py / train_l0.py)
+  c1: {lr: 1.0, weight_decay: 1.0}
+  c2: {lr: 0.3333333333, weight_decay: 1.0}
+  c3: {lr: 3.0, weight_decay: 1.0}
+  c4: {lr: 1.0, weight_decay: 10.0}
+lr:             # logistic regression (C multiplier)
+  c1: {C: 1.0}
+  c2: {C: 0.3333333333}
+  c3: {C: 3.0}
+  c4: {C: 0.1}
+lgbm:           # LightGBM
+  c1: {learning_rate: 1.0, min_child_samples: 1.0}
+  c2: {learning_rate: 0.3333333333, min_child_samples: 1.0}
+  c3: {learning_rate: 3.0, min_child_samples: 1.0}
+  c4: {learning_rate: 1.0, min_child_samples: 4.0}
+pixel:          # MobileNetV2-BiLSTM, X3D-S, VideoMAE-B; skeleton baselines (same rule)
+  c1: {lr: 1.0, weight_decay: 1.0}
+  c2: {lr: 0.3333333333, weight_decay: 1.0}
+  c3: {lr: 3.0, weight_decay: 1.0}
+  c4: {lr: 1.0, weight_decay: 10.0}

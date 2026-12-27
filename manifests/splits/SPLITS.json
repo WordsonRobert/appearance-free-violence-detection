@@ -1,0 +1,11 @@
+{
+ "files": {
+  "lodo_source_partition.csv": "a6d444a1e3ec3f9ed70ccc3ee26824324113429b764cf7c335d1f0733b71a7bc",
+  "rlvs_inner_partition.csv": "2463655efe6f116101afae9e7d912390fda31a6ccdaa34aaeb4e025a92d503e4"
+ },
+ "split_sha256": "1c676e4656038d6fae097fbf1df31c95706ecda51fa6b439034a5843f0643ed5",
+ "made_with": {
+  "scikit-learn": "1.9.1"
+ },
+ "amendment": "A-001 (docs/SAP_AMENDMENTS.md)"
+}

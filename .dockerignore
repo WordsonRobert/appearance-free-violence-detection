@@ -1,0 +1,10 @@
+data/
+caches/
+runs/
+sealed/
+scratch/
+release/
+build/
+*.pickle
+.git/
+**/__pycache__/

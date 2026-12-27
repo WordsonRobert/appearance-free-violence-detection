@@ -1,0 +1,54 @@
+# Numbers REPORTED BY ORIGINAL AUTHORS (T2 block '†'). Entered by hand (user-authorised, 2026-12-27) from the
+# papers themselves, after reading the cited table/sentence in the PDF; NEVER mixed with re-run numbers (CLAUDE.md
+# commandment 6); no significance claims are made against them. Each entry records the PDF actually read (URL,
+# version, SHA-256), the table, the PDF page, the metric exactly as reported, the authors' split, and a verbatim quote.
+# Not included (could not be verified from an open copy of the paper): FuseMamba-VD (IEEE AVSS 2026,
+# doi 10.1109/avss69871.2026.11814913; no open preprint found); "LG-SPIL" (no paper with that name found).
+# Secondary citations (numbers that a paper copies from other papers, e.g. the other rows of CUE-Net Table 1) are
+# deliberately not used; each number comes from the paper that introduced the method.
+entries:
+  - model: Flow Gated Network
+    citation: "Cheng, Cai & Li, RWF-2000: An Open Large Scale Video Database for Violence Detection, ICPR 2020"
+    source: "arXiv:1911.05913v3 (https://arxiv.org/pdf/1911.05913v3), sha256 9b8e5708a2041df9ee7d17c4001da838c0a310bead75bff03d9b04086e0a5e08"
+    table: "Table V (also Table III, Fusion (P3D))"
+    page: 6
+    dataset: RWF-2000
+    split: "official RWF-2000 test set (authors' database)"
+    metric: accuracy
+    value: 87.25
+    unit: "%"
+    quote: "Table V, row 'Ours (best version)': Accuracy(%) 87.25, Params (M) 0.27"
+  - model: SPIL
+    citation: "Su, Lin, Zhu & Wu, Human Interaction Learning on 3D Skeleton Point Clouds for Video Violence Recognition, ECCV 2020 (LNCS, doi 10.1007/978-3-030-58548-8_5)"
+    source: "ECVA open-access PDF https://www.ecva.net/papers/eccv_2020/papers_ECCV/papers/123490069.pdf, sha256 ba838a1eb690ff0eb6cb390bfcbe5b950ab22d5f1d3051bc2fea1ede2a4c1a5c"
+    table: "Table 4 (Comparison with state-of-the-art on the RWF-2000 dataset)"
+    page: 12
+    dataset: RWF-2000
+    split: "RWF-2000 (official split, as stated by the dataset authors)"
+    metric: accuracy
+    value: 89.3
+    unit: "%"
+    quote: "Table 4, row 'Ours | SPIL Convolution | 89.3'"
+  - model: CUE-Net
+    citation: "Senadeera, Yang, Kollias & Slabaugh, CUE-Net: Violence Detection Video Analytics with Spatial Cropping, Enhanced UniformerV2 and Modified Efficient Additive Attention, CVPR Workshops 2024"
+    source: "arXiv:2404.18952v1 (https://arxiv.org/pdf/2404.18952v1), sha256 b4463d81aee036f84cc761504c0a9c798c772bfde1390952207fa338fd70753e"
+    table: "Table 1 (Results comparison for the RWF-2000 Dataset)"
+    page: 7
+    dataset: RWF-2000
+    split: "80%-20% predefined train-test split (the official RWF-2000 split)"
+    metric: accuracy
+    value: 94.00
+    unit: "%"
+    quote: "On the RWF-2000 dataset, our CUE-Net architecture reaches an accuracy of 94.00%"
+  - model: IDG-ViolenceNet
+    citation: "Huang & Jiang, IDG-ViolenceNet: A Video Violence Detection Model Integrating Identity-Aware Graphs and 3D-CNN, Sensors 25(20):6272, 2025 (doi 10.3390/s25206272)"
+    source: "MDPI open-access PDF https://www.mdpi.com/1424-8220/25/20/6272/pdf, sha256 6e011c395c1d533425e319531ff2ca79afe1c365caa4665755b692be64cb649a"
+    table: "Table 2 (Performance Comparison of the Proposed Method on Different Datasets)"
+    page: 16
+    dataset: RWF-2000
+    split: "authors' own 6:2:2 video-level, class-stratified split (p. 15) — NOT the official RWF-2000 test set; mean ± SD over five seeds"
+    metric: auroc
+    value: 0.91
+    value_sd: 0.018
+    also_reported: {accuracy: 89.40, accuracy_sd: 2.65, unit: "%"}
+    quote: "Table 2, row 'RWF-2000': Accuracy 89.40 ± 2.65, Precision 90.00 ± 2.70, Recall 91.04 ± 2.98, F1 89.9 ± 2.24, AUC 0.91 ± 0.018"

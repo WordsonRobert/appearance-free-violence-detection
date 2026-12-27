@@ -1,0 +1,18 @@
+{
+ "commit": "824d2a56cb14b5e88ab60287f0b6fa7fde3b611a",
+ "bitwise_reproducible": true,
+ "digests": [
+  "b433bdfade2143697c879b8771b471ddc50b6ac1cc7a6a607641dd8f1042285a",
+  "b433bdfade2143697c879b8771b471ddc50b6ac1cc7a6a607641dd8f1042285a"
+ ],
+ "gpu": "NVIDIA GeForce RTX 4050 Laptop GPU",
+ "ci_runs": [
+  {
+   "conclusion": "success",
+   "name": "ci",
+   "status": "completed"
+  }
+ ],
+ "ci_green": true,
+ "passes": true
+}

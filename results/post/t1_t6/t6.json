@@ -1,0 +1,145 @@
+{
+ "models": {
+  "pg-L1": {
+   "run_id": "pg-L1-rwf-tune-4db6fd3947b1",
+   "tcfg": "c3",
+   "flops_per_clip": 33329408,
+   "cpu_latency_s": 0.0015644199993403163,
+   "params": 86403
+  },
+  "pg-L2": {
+   "run_id": "pg-L2-rwf-tune-c27421e9bdec",
+   "tcfg": "c3",
+   "flops_per_clip": 34607360,
+   "cpu_latency_s": 0.00155512300261762,
+   "params": 89731
+  },
+  "pg-L3": {
+   "run_id": "pg-L3-rwf-tune-a90cc7b1990a",
+   "tcfg": "c3",
+   "flops_per_clip": 37372160,
+   "cpu_latency_s": 0.0016178875011974014,
+   "params": 96691
+  },
+  "pg-L4": {
+   "run_id": "pg-L4-rwf-tune-31293dac2be4",
+   "tcfg": "c3",
+   "flops_per_clip": 51626240,
+   "cpu_latency_s": 0.0017504209972685203,
+   "params": 133811
+  },
+  "pg-L5": {
+   "run_id": "pg-L5-rwf-tune-d1ba6d3e29e2",
+   "tcfg": "c3",
+   "flops_per_clip": 54280448,
+   "cpu_latency_s": 0.0017736350018822122,
+   "params": 140723
+  },
+  "pg-L7": {
+   "run_id": "pg-L7-rwf-tune-b448efcfce8e",
+   "tcfg": "c3",
+   "flops_per_clip": 54624512,
+   "cpu_latency_s": 0.0017816805011534598,
+   "params": 141299
+  },
+  "pg-L8": {
+   "run_id": "pg-L8-rwf-tune-a05b67d164bb",
+   "tcfg": "c3",
+   "flops_per_clip": 67207424,
+   "cpu_latency_s": 0.0019097450021945406,
+   "params": 174067
+  },
+  "cign2d": {
+   "run_id": "cign2d-L4-rwf-tune-550f1239f25d",
+   "tcfg": "c3",
+   "flops_per_clip": 82600192,
+   "cpu_latency_s": 0.004098643999896012,
+   "params": 151476
+  },
+  "deepsets": {
+   "run_id": "deepsets-L4-rwf-tune-23c68c4d798c",
+   "tcfg": "c2",
+   "flops_per_clip": 19923200,
+   "cpu_latency_s": 0.00043883349644602276,
+   "params": 60482
+  },
+  "cign3d": {
+   "run_id": "cign3d-L8-rwf-tune-9f6931de1d89",
+   "tcfg": "c3",
+   "flops_per_clip": 128827648,
+   "cpu_latency_s": 0.00561491800181102,
+   "params": 297508
+  },
+  "l0-fixed": {
+   "run_id": "l0-fixed-c3-e73d84f70fab",
+   "tcfg": "c3",
+   "flops_per_clip": null,
+   "cpu_latency_s": null,
+   "params": 20626
+  },
+  "mnv2_bilstm": {
+   "run_id": "px-mnv2_bilstm-rwf-c3-3927de75e0e1",
+   "tcfg": "c3",
+   "flops_per_clip": 9583818752,
+   "cpu_latency_s": 0.3079365255034645,
+   "params": 5374722
+  },
+  "x3d_s": {
+   "run_id": "px-x3d_s-rwf-c4-fd742beedbc4",
+   "tcfg": "c4",
+   "flops_per_clip": 3924154016,
+   "cpu_latency_s": 0.080711128499388,
+   "params": 2978772
+  },
+  "videomae_b": {
+   "run_id": "px-videomae_b-rwf-c2-33830aeaad76",
+   "tcfg": "c2",
+   "flops_per_clip": 270054460416,
+   "cpu_latency_s": 1.7620527955004945,
+   "params": 86228738
+  },
+  "stgcnpp": {
+   "run_id": "sk-stgcnpp-rwf-c4-73a79ada8c42",
+   "tcfg": "c4",
+   "flops_per_clip": null,
+   "cpu_latency_s": null,
+   "params": 1378110
+  }
+ },
+ "extractors": {
+  "extract_frames": {
+   "seconds_per_clip_median": 0.10896881496881497,
+   "n_entries": 4
+  },
+  "extract_det": {
+   "seconds_per_clip_median": 1.431748816370964,
+   "n_entries": 10
+  },
+  "extract_track": {
+   "seconds_per_clip_median": 0.020374999999999997,
+   "n_entries": 4
+  },
+  "extract_pose": {
+   "seconds_per_clip_median": 1.3064360277993339,
+   "n_entries": 5
+  },
+  "lift3d": {
+   "seconds_per_clip_median": 0.15672053014553014,
+   "n_entries": 6
+  },
+  "graph_pg": {
+   "seconds_per_clip_median": 0.016200207900207902,
+   "n_entries": 4
+  },
+  "objfeat": {
+   "seconds_per_clip_median": 0.01683991683991684,
+   "n_entries": 5
+  },
+  "skel2d": {
+   "seconds_per_clip_median": 0.00265,
+   "n_entries": 4
+  }
+ },
+ "latency_device": "cpu (torch threads 4), batch 1",
+ "flops_note": "graph models: full person/time masks (upper bound); FlopCounterMode counts matmul/conv"
+}

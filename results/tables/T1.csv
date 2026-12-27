@@ -1,0 +1,5 @@
+dataset,clips,violent,non_violent,dedup_groups,within_links,cross_links
+rwf2000,2000,1000,1000,901,2074,219
+rlvs,2000,1000,1000,1258,1963,12
+hockey,1000,500,500,990,10,0
+scvd,481,235,246,253,854,207

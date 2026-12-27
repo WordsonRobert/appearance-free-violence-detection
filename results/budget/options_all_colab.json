@@ -1,0 +1,137 @@
+{
+ "device": {
+  "mnv2_bilstm": "L4",
+  "x3d_s": "L4",
+  "videomae_b": "L4",
+  "stgcnpp": "L4",
+  "ctrgcn": "L4"
+ },
+ "upper_bound_rates": [
+  "stgcnpp",
+  "ctrgcn"
+ ],
+ "budget_now": "CU used \u2248 2.99 / 140 (2.1%); spendable before reserve: 130.01",
+ "cu_per_hour_L4": 1.94,
+ "scenarios": {
+  "all15": {
+   "protocols": 15,
+   "L4_h": 677.9,
+   "colab_cu": 1315.1,
+   "laptop_gpu_h": 0.0,
+   "hours_per_model": {
+    "mnv2_bilstm": 79.0,
+    "x3d_s": 39.5,
+    "videomae_b": 38.8,
+    "stgcnpp": 355.6,
+    "ctrgcn": 165.0
+   },
+   "colab_cu_without": {
+    "mnv2_bilstm": 1161.8,
+    "x3d_s": 1238.5,
+    "videomae_b": 1239.8,
+    "stgcnpp": 625.2,
+    "ctrgcn": 995.0
+   }
+  },
+  "all15+reuse": {
+   "protocols": 15,
+   "L4_h": 546.8,
+   "colab_cu": 1060.8,
+   "laptop_gpu_h": 0.0,
+   "hours_per_model": {
+    "mnv2_bilstm": 65.8,
+    "x3d_s": 32.8,
+    "videomae_b": 31.1,
+    "stgcnpp": 285.0,
+    "ctrgcn": 132.2
+   },
+   "colab_cu_without": {
+    "mnv2_bilstm": 933.2,
+    "x3d_s": 997.2,
+    "videomae_b": 1000.5,
+    "stgcnpp": 507.9,
+    "ctrgcn": 804.4
+   }
+  },
+  "rlvs5": {
+   "protocols": 10,
+   "L4_h": 517.7,
+   "colab_cu": 1004.4,
+   "laptop_gpu_h": 0.0,
+   "hours_per_model": {
+    "mnv2_bilstm": 62.8,
+    "x3d_s": 31.3,
+    "videomae_b": 29.3,
+    "stgcnpp": 269.3,
+    "ctrgcn": 124.9
+   },
+   "colab_cu_without": {
+    "mnv2_bilstm": 882.6,
+    "x3d_s": 943.7,
+    "videomae_b": 947.6,
+    "stgcnpp": 482.0,
+    "ctrgcn": 762.1
+   }
+  },
+  "rlvs5+reuse": {
+   "protocols": 10,
+   "L4_h": 418.7,
+   "colab_cu": 812.3,
+   "laptop_gpu_h": 0.0,
+   "hours_per_model": {
+    "mnv2_bilstm": 52.8,
+    "x3d_s": 26.3,
+    "videomae_b": 23.5,
+    "stgcnpp": 215.9,
+    "ctrgcn": 100.2
+   },
+   "colab_cu_without": {
+    "mnv2_bilstm": 709.9,
+    "x3d_s": 761.3,
+    "videomae_b": 766.7,
+    "stgcnpp": 393.5,
+    "ctrgcn": 617.9
+   }
+  },
+  "core5": {
+   "protocols": 5,
+   "L4_h": 357.6,
+   "colab_cu": 693.7,
+   "laptop_gpu_h": 0.0,
+   "hours_per_model": {
+    "mnv2_bilstm": 46.6,
+    "x3d_s": 23.2,
+    "videomae_b": 19.8,
+    "stgcnpp": 183.0,
+    "ctrgcn": 84.9
+   },
+   "colab_cu_without": {
+    "mnv2_bilstm": 603.3,
+    "x3d_s": 648.7,
+    "videomae_b": 655.3,
+    "stgcnpp": 338.7,
+    "ctrgcn": 529.0
+   }
+  },
+  "core5+reuse": {
+   "protocols": 5,
+   "L4_h": 290.6,
+   "colab_cu": 563.8,
+   "laptop_gpu_h": 0.0,
+   "hours_per_model": {
+    "mnv2_bilstm": 39.8,
+    "x3d_s": 19.8,
+    "videomae_b": 15.9,
+    "stgcnpp": 146.9,
+    "ctrgcn": 68.1
+   },
+   "colab_cu_without": {
+    "mnv2_bilstm": 486.5,
+    "x3d_s": 525.3,
+    "videomae_b": 532.9,
+    "stgcnpp": 278.8,
+    "ctrgcn": 431.6
+   }
+  }
+ }
+}

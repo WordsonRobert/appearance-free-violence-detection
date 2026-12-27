@@ -1,0 +1,6 @@
+# CU per hour. source: user | blog-estimate | measured. Replace with measured values (D-007).
+A100_highmem: {cu_per_hour: 12.0, source: user}
+A100: {cu_per_hour: 12.0, source: user-assumed-same}
+L4: {cu_per_hour: 2.73, source: "colab usage 2026-12-15 (measured, live L4 assignment)"}
+T4: {cu_per_hour: 1.19, source: blog-estimate}
+CPU: {cu_per_hour: 0.1, source: blog-estimate-upper}

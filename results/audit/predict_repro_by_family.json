@@ -1,0 +1,134 @@
+{
+ "CIGN2D-L4": {
+  "n_runs": 15,
+  "max_diff": {
+   "median": 2.384185791015625e-07,
+   "max": 3.129243850708008e-07
+  },
+  "mean_diff": "not recorded"
+ },
+ "CIGN3D-L8": {
+  "n_runs": 15,
+  "max_diff": {
+   "median": 2.384185791015625e-07,
+   "max": 2.980232238769531e-07
+  },
+  "mean_diff": "not recorded"
+ },
+ "L0GatLstm-fixed": {
+  "n_runs": 61,
+  "max_diff": {
+   "median": 0.0,
+   "max": 0.0
+  },
+  "mean_diff": "not recorded"
+ },
+ "NodeDeepSets-L4": {
+  "n_runs": 15,
+  "max_diff": {
+   "median": 3.2782554626464844e-07,
+   "max": 5.364418029785156e-07
+  },
+  "mean_diff": "not recorded"
+ },
+ "PersonGraphNet-L1": {
+  "n_runs": 15,
+  "max_diff": {
+   "median": 1.7881393432617188e-07,
+   "max": 2.384185791015625e-07
+  },
+  "mean_diff": "not recorded"
+ },
+ "PersonGraphNet-L2": {
+  "n_runs": 15,
+  "max_diff": {
+   "median": 1.7881393432617188e-07,
+   "max": 3.5762786865234375e-07
+  },
+  "mean_diff": "not recorded"
+ },
+ "PersonGraphNet-L3": {
+  "n_runs": 14,
+  "max_diff": {
+   "median": 1.7881393432617188e-07,
+   "max": 1.7881393432617188e-07
+  },
+  "mean_diff": "not recorded"
+ },
+ "PersonGraphNet-L4": {
+  "n_runs": 15,
+  "max_diff": {
+   "median": 1.7881393432617188e-07,
+   "max": 2.980232238769531e-07
+  },
+  "mean_diff": "not recorded"
+ },
+ "PersonGraphNet-L5": {
+  "n_runs": 15,
+  "max_diff": {
+   "median": 1.7881393432617188e-07,
+   "max": 3.5762786865234375e-07
+  },
+  "mean_diff": "not recorded"
+ },
+ "PersonGraphNet-L7": {
+  "n_runs": 15,
+  "max_diff": {
+   "median": 1.7881393432617188e-07,
+   "max": 2.384185791015625e-07
+  },
+  "mean_diff": "not recorded"
+ },
+ "PersonGraphNet-L8": {
+  "n_runs": 15,
+  "max_diff": {
+   "median": 1.7881393432617188e-07,
+   "max": 2.980232238769531e-07
+  },
+  "mean_diff": "not recorded"
+ },
+ "mnv2_bilstm": {
+  "n_runs": 4,
+  "max_diff": {
+   "median": 0.046355172991752625,
+   "max": 0.052882879972457886
+  },
+  "mean_diff": {
+   "median": 0.004990313940636387,
+   "max": 0.005769504267016697
+  }
+ },
+ "stgcnpp": {
+  "n_runs": 21,
+  "max_diff": {
+   "median": 0.001972019672393799,
+   "max": 0.005466759204864502
+  },
+  "mean_diff": {
+   "median": 0.00023627554526831142,
+   "max": 0.0005295996127516893
+  }
+ },
+ "videomae_b": {
+  "n_runs": 4,
+  "max_diff": {
+   "median": 0.01155659556388855,
+   "max": 0.023093774914741516
+  },
+  "mean_diff": {
+   "median": 0.000508701024650871,
+   "max": 0.000685134942256319
+  }
+ },
+ "x3d_s": {
+  "n_runs": 21,
+  "max_diff": {
+   "median": 0.049420326948165894,
+   "max": 0.07453718781471252
+  },
+  "mean_diff": {
+   "median": 0.0016372998758759892,
+   "max": 0.002514582710862351
+  }
+ }
+}

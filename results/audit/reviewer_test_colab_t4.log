@@ -1,0 +1,115 @@
+===== CELL a1_setup
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+google-colab 1.0.0 requires pandas==2.2.3, but you have pandas 3.0.6 which is incompatible.
+ibis-framework 9.5.0 requires python-dateutil<3,>=2.8.2, but you have python-dateutil 4.0.0 which is incompatible.
+tifffile 2026.12.12 requires numpy>=2.1, but you have numpy 1.26.4 which is incompatible.
+cudf-cu13 26.6.0 requires pandas<2.4.0,>=2.0, but you have pandas 3.0.6 which is incompatible.
+cudf-cu13 26.6.0 requires pyarrow<24,>=19.0.0, but you have pyarrow 18.1.0 which is incompatible.
+cudf-polars-cu13 26.6.0 requires polars<1.40,>=1.35, but you have polars 2.2.0 which is incompatible.
+ml-dtypes 0.7.0 requires numpy>=2.0.0, but you have numpy 1.26.4 which is incompatible.
+ml-dtypes 0.7.0 requires numpy>=2.1.0; python_version >= "3.13", but you have numpy 1.26.4 which is incompatible.
+xarray-einstats 0.11.0 requires numpy>=2.0, but you have numpy 1.26.4 which is incompatible.
+cupy-cuda13x 14.0.1 requires numpy<2.6,>=2.0, but you have numpy 1.26.4 which is incompatible.
+ydf 0.15.0 requires protobuf<7.0.0,>=5.29.1, but you have protobuf 7.37.0 which is incompatible.
+jaxlib 0.11.1 requires numpy>=2.0, but you have numpy 1.26.4 which is incompatible.
+jax 0.11.1 requires numpy>=2.1, but you have numpy 1.26.4 which is incompatible.
+tobler 0.14.1 requires numpy>=2.0, but you have numpy 1.26.4 which is incompatible.
+dm-tree 0.1.10 requires numpy>=2.1.0; python_version >= "3.13", but you have numpy 1.26.4 which is incompatible.
+geopandas 1.2.1 requires numpy>=2, but you have numpy 1.26.4 which is incompatible.
+shap 0.54.1 requires numpy>=2, but you have numpy 1.26.4 which is incompatible.
+rasterio 1.5.2 requires numpy>=2, but you have numpy 1.26.4 which is incompatible.
+betterproto 2.0.0b7 requires python-dateutil<3.0,>=2.8, but you have python-dateutil 4.0.0 which is incompatible.
+torch 2.14.1+cu130 requires sympy>=1.13.3, but you have sympy 1.13.1 which is incompatible.
+pytensor 2.38.3 requires numpy>=2.0, but you have numpy 1.26.4 which is incompatible.
+dask-cudf-cu13 26.6.0 requires pandas<2.4.0,>=2.0, but you have pandas 3.0.6 which is incompatible.
+nibabel 5.5.0 requires numpy>=2.0, but you have numpy 1.26.4 which is incompatible.
+bigframes 2.55.0 requires pyarrow>=23.0.1, but you have pyarrow 18.1.0 which is incompatible.
+bigframes 2.55.0 requires python-dateutil<3,>=2.8.2, but you have python-dateutil 4.0.0 which is incompatible.
+datasets 5.0.1 requires fsspec[http]<=2026.6.0,>=2023.1.0, but you have fsspec 2026.9.0 which is incompatible.
+datasets 5.0.1 requires pyarrow>=21.0.0, but you have pyarrow 18.1.0 which is incompatible.
+$ pip -q install -r env/release-requirements.txt
+===== CELL a1_setup OK 482s
+===== CELL a2_bundle
+bundle sha256 PASS
+$ tar -xzf /content/gat_tables_bundle.tar.gz -C /content/gat
+===== CELL a2_bundle OK 0s
+===== CELL a3_verify
+ledger OK: 1513 entries, head 960edbf3bfc5e02160ef7b68d7d391abe8dd608c687c69d170b91d9738d3a962
+$ python scripts/verify_ledger.py
+Merkle root 70db3381682cf4fa6d554c3f78c19aa7bb42ced5f4eab85874abd82ed03581c2 PASS
+===== CELL a3_verify OK 0s
+===== CELL a4_rebuild
+/content/gat/scripts/make_results.py:553: SyntaxWarning: invalid escape sequence '\_'
+  "scripts/post\_geom\_common.py), all seeds; corruptions: severity index, first-seed checkpoint per cell "
+{
+ "confirmatory_source": "results/unblinded/confirmatory_corrected.json",
+ "confirmatory_sha256": "56a4eac9894033b755d89df948dc964d8886ac3c55f9b1abbadbeb617ad2eac4",
+ "complete": [
+  "F1",
+  "F10",
+  "F11",
+  "F12",
+  "F2",
+  "F3",
+  "F4",
+  "F5",
+  "F6",
+  "F7",
+  "F8",
+  "F9",
+  "T1",
+  "T2",
+  "T3",
+  "T4",
+  "T5",
+  "T6",
+  "T7",
+  "T8",
+  "T9"
+ ],
+ "partial": {},
+ "pending": {},
+ "seconds": 278.4,
+ "n_macros": 1014
+}
+$ python scripts/make_results.py
+rebuild took 280 s
+tables byte-identical to the committed ones: PASS
+===== CELL a4_rebuild OK 280s
+===== CELL b1_retrain
+$ tar -xzf /content/gat_retrain_bundle.tar.gz -C /content/gat
+48 max=0.9148
+[vmap] epoch 17/40 lr=3.00e-03 val AUROC mean=0.9149 min=0.9149 max=0.9149
+[vmap] epoch 18/40 lr=3.00e-03 val AUROC mean=0.9181 min=0.9181 max=0.9181
+[vmap] epoch 19/40 lr=3.00e-03 val AUROC mean=0.9193 min=0.9193 max=0.9193
+[vmap] epoch 20/40 lr=3.00e-03 val AUROC mean=0.9369 min=0.9369 max=0.9369
+[vmap] epoch 21/40 lr=3.00e-03 val AUROC mean=0.9238 min=0.9238 max=0.9238
+[vmap] epoch 22/40 lr=3.00e-03 val AUROC mean=0.9180 min=0.9180 max=0.9180
+[vmap] epoch 23/40 lr=3.00e-03 val AUROC mean=0.9036 min=0.9036 max=0.9036
+[vmap] epoch 24/40 lr=3.00e-03 val AUROC mean=0.9022 min=0.9022 max=0.9022
+[vmap] epoch 25/40 lr=3.00e-03 val AUROC mean=0.9120 min=0.9120 max=0.9120
+[vmap] epoch 26/40 lr=3.00e-03 val AUROC mean=0.9421 min=0.9421 max=0.9421
+[vmap] epoch 27/40 lr=3.00e-03 val AUROC mean=0.9091 min=0.9091 max=0.9091
+[vmap] epoch 28/40 lr=3.00e-03 val AUROC mean=0.9053 min=0.9053 max=0.9053
+[vmap] epoch 29/40 lr=3.00e-03 val AUROC mean=0.9215 min=0.9215 max=0.9215
+[vmap] epoch 30/40 lr=3.00e-03 val AUROC mean=0.8894 min=0.8894 max=0.8894
+[vmap] epoch 31/40 lr=3.00e-03 val AUROC mean=0.9185 min=0.9185 max=0.9185
+[vmap] epoch 32/40 lr=3.00e-03 val AUROC mean=0.9280 min=0.9280 max=0.9280
+[vmap] epoch 33/40 lr=3.00e-03 val AUROC mean=0.9156 min=0.9156 max=0.9156
+[vmap] epoch 34/40 lr=3.00e-03 val AUROC mean=0.9168 min=0.9168 max=0.9168
+[vmap] epoch 35/40 lr=3.00e-03 val AUROC mean=0.9330 min=0.9330 max=0.9330
+[vmap] epoch 36/40 lr=3.00e-03 val AUROC mean=0.8911 min=0.8911 max=0.8911
+[vmap] epoch 37/40 lr=3.00e-03 val AUROC mean=0.9091 min=0.9091 max=0.9091
+[vmap] epoch 38/40 lr=3.00e-03 val AUROC mean=0.9289 min=0.9289 max=0.9289
+[vmap] epoch 39/40 lr=3.00e-03 val AUROC mean=0.9174 min=0.9174 max=0.9174
+[vmap] epoch 40/40 lr=3.00e-03 val AUROC mean=0.9113 min=0.9113 max=0.9113
+{"val_auroc_per_seed": [0.942081], "val_auroc_mean": 0.942081, "best_epoch_per_seed": [25], "n_train": 1352, "n_val": 227, "seconds": 194.1, "peak_vram_mib": 2071.1, "n_params": 297508}
+ 
+retrain took 224 s
+===== CELL b1_retrain OK 243s
+===== CELL b2_compare
+validation AUROC: logged (c3, seed 0) 0.9336 | retrained 0.942081
+RWF-2000 test AUROC of the retrained seed: 0.9237
+Note: one seed on different hardware/software; compare with the per-seed spread in T2 (seed mean ± SD).
+===== CELL b2_compare OK 0s
+REVIEWER_TEST_END

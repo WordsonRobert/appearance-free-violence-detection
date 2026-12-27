@@ -1,0 +1,10 @@
+numpy==1.26.4
+pandas==2.2.3
+pyarrow==18.1.0
+scikit-learn==1.5.2
+scipy==1.14.1
+pytest==8.3.4
+ruff==0.8.4
+pyrage==1.2.3
+opencv-python-headless==4.10.0.84
+pyyaml==6.0.2

@@ -1,0 +1,12 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv venv --python 3.11 && uv pip install -r env/ci-requirements.txt
+      - run: uv run --no-project ruff check src tests scripts
+      - run: uv run --no-project python scripts/verify_ledger.py ledger/ledger.jsonl
+      - run: PYTHONPATH=src uv run --no-project pytest -q

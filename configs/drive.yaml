@@ -1,0 +1,3 @@
+# Drive backup remote (rclone). gdrive: is READ-ONLY (drive.readonly) -> needs a write-capable remote.
+remote: "gdrive_gat:"
+root: "GAT_violence1"

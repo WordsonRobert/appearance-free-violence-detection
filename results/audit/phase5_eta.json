@@ -1,0 +1,220 @@
+{
+ "generated": "2026-12-27T16:43",
+ "measured_medians_h": {
+  "cign3d_rwf_3seed": 0.08,
+  "cign3d_lodo_3seed": 0.178,
+  "lift3d_per_dataset": 0.072,
+  "graph_build_per_dataset": 0.006,
+  "vmae_laptop_train": 3.28
+ },
+ "items": [
+  {
+   "item": "finish-runs",
+   "deliverables": "inputs",
+   "phase": "req",
+   "status": "done",
+   "build_h_estimate": 0.0,
+   "compute_h": 0.0,
+   "lane": "laptop_gpu",
+   "done": "2026-12-27T16:43",
+   "note": "VideoMAE lodo:scvd c3 on laptop (measured scvd c4: 4.3 h, started 10:09) + Colab c2/audit/5 preds"
+  },
+  {
+   "item": "preds-h1-g1-merkle",
+   "deliverables": "T5 inputs",
+   "phase": "req",
+   "status": "done",
+   "build_h_estimate": 0.0,
+   "compute_h": 0.0,
+   "lane": "laptop_gpu",
+   "done": "2026-12-27T16:43",
+   "note": "4 VideoMAE scvd sealed preds, A-003 text, h1_comparator, gate_g1, merkle --commit"
+  },
+  {
+   "item": "unblind.py",
+   "deliverables": "T2-T5,F2,F3,F6",
+   "phase": "req",
+   "status": "done (ran once 2026-12-27)",
+   "build_h_estimate": 0.0,
+   "compute_h": 0.0,
+   "lane": "cpu",
+   "done": "2026-12-27T16:43",
+   "note": "label decryption, ledger+Merkle checks, all SAP \u00a76 analyses wired (confirmatory.py/bootstrap/conformal modules exist), UNBLINDED.lock"
+  },
+  {
+   "item": "UNBLIND (user OK)",
+   "deliverables": "-",
+   "phase": "gate",
+   "status": "done",
+   "build_h_estimate": 0.0,
+   "compute_h": 0.0,
+   "lane": "cpu",
+   "done": "2026-12-27T16:43",
+   "note": "run once: bootstrap 10k x cells, permutations, DeLong, GLMM MCMC (compute = estimate)"
+  },
+  {
+   "item": "variance decomposition (flagship, 4 sources)",
+   "deliverables": "F10",
+   "phase": "val",
+   "status": "not run",
+   "build_h_estimate": 2.0,
+   "compute_h": 3.19,
+   "lane": "laptop_gpu",
+   "done": "2026-12-27T21:55",
+   "note": "seed/data order/aug RNG/split x 10 levels on RWF (one-at-a-time); extractor-TTA, hardware and the VideoMAE half are NOT in this ETA (see blockers)"
+  },
+  {
+   "item": "learning curves (flagship)",
+   "deliverables": "F12",
+   "phase": "val",
+   "status": "not run",
+   "build_h_estimate": 1.0,
+   "compute_h": 2.38,
+   "lane": "laptop_gpu",
+   "done": "2026-12-28T00:17",
+   "note": "train fractions 0.1/0.25/0.5 (+1.0 existing) on rwf + 4 LODO, 3 seeds"
+  },
+  {
+   "item": "interpretability suite",
+   "deliverables": "T8, F9",
+   "phase": "val",
+   "status": "not built",
+   "build_h_estimate": 8.0,
+   "compute_h": 3.0,
+   "lane": "laptop_gpu",
+   "done": "2026-12-28T06:43",
+   "note": "attention vs Saliency/IG/GNNExplainer/PGExplainer; fidelity+-, deletion/insertion AUC vs random; Adebayo randomization; planted-signal synthetic check (method comparison on val; test numbers post-unblinding)"
+  },
+  {
+   "item": "calibration",
+   "deliverables": "F7 (+T2 cols)",
+   "phase": "post",
+   "status": "module exists",
+   "build_h_estimate": 1.5,
+   "compute_h": 0.1,
+   "lane": "cpu",
+   "done": "2026-12-28T05:19",
+   "note": "temperature on source val, ECE/Brier, reliability, ID->OOD gap"
+  },
+  {
+   "item": "conformal",
+   "deliverables": "F6",
+   "phase": "post",
+   "status": "module exists",
+   "build_h_estimate": 3.0,
+   "compute_h": 2.0,
+   "lane": "laptop_gpu",
+   "done": "2026-12-28T10:13",
+   "note": "CRC + RCPS per target, 'not attainable' cells per SAP \u00a79; needs new scoring of the source-negative calibration banks (1.5-2.3k clips per target) for CIGN-3D + pixel models (compute = estimate)"
+  },
+  {
+   "item": "multiverse analysis",
+   "deliverables": "F4",
+   "phase": "post",
+   "status": "runs done (45/45)",
+   "build_h_estimate": 1.5,
+   "compute_h": 0.1,
+   "lane": "cpu",
+   "done": "2026-12-28T09:49",
+   "note": "BH q=0.10 Family 4, spec curve, partial variance decomposition (A-002 Q7)"
+  },
+  {
+   "item": "pose-noise curves",
+   "deliverables": "F5, T9",
+   "phase": "post",
+   "status": "not built",
+   "build_h_estimate": 3.0,
+   "compute_h": 1.86,
+   "lane": "laptop_gpu",
+   "done": "2026-12-28T14:35",
+   "note": "keypoint noise 0-40% (5 levels) -> rebuild 2D/3D inputs per dataset -> re-infer geometric models"
+  },
+  {
+   "item": "robustness corruptions (pixel + geometric)",
+   "deliverables": "T9",
+   "phase": "post",
+   "status": "not built",
+   "build_h_estimate": 4.0,
+   "compute_h": 4.0,
+   "lane": "laptop_gpu",
+   "done": "2026-12-28T20:43",
+   "note": "blur/noise/JPEG/occlusion x 3 severities; pixel models re-inferred on the laptop (estimate)"
+  },
+  {
+   "item": "privacy probes (scene-ID from features)",
+   "deliverables": "T7, F8",
+   "phase": "post",
+   "status": "partial (scene probe code exists)",
+   "build_h_estimate": 2.0,
+   "compute_h": 0.5,
+   "lane": "laptop_gpu",
+   "done": "2026-12-28T21:13",
+   "note": "linear probes on frozen features; gender-proxy and re-ID need labels we do not have (blocker)"
+  },
+  {
+   "item": "early detection",
+   "deliverables": "F11",
+   "phase": "post",
+   "status": "not built",
+   "build_h_estimate": 2.0,
+   "compute_h": 1.0,
+   "lane": "laptop_gpu",
+   "done": "2026-12-28T22:13",
+   "note": "scores on truncated windows (first 25/50/75/100% of the clip) for flagship + baselines"
+  },
+  {
+   "item": "subgroups",
+   "deliverables": "T2/T3 supp.",
+   "phase": "post",
+   "status": "not built",
+   "build_h_estimate": 2.0,
+   "compute_h": 0.2,
+   "lane": "cpu",
+   "done": "2026-12-28T22:55",
+   "note": "persons count, person height, keypoint confidence, detector failure"
+  },
+  {
+   "item": "error taxonomy (sheet)",
+   "deliverables": "supp.",
+   "phase": "post",
+   "status": "not built",
+   "build_h_estimate": 1.0,
+   "compute_h": 0.0,
+   "lane": "cpu",
+   "done": "2026-12-28T23:43",
+   "note": "seeded random sample per cell -> review sheet; categories need a human look at the clips (blocker)"
+  },
+  {
+   "item": "T1 / T6 / F1",
+   "deliverables": "T1, T6, F1",
+   "phase": "post",
+   "status": "inputs exist",
+   "build_h_estimate": 3.5,
+   "compute_h": 0.5,
+   "lane": "laptop_gpu",
+   "done": "2026-12-29T03:43",
+   "note": "datasets/dedup/protocols table; params, FLOPs, latency, extractor cost; pipeline figure"
+  },
+  {
+   "item": "make results + REFORMS",
+   "deliverables": "T1-T9, F1-F12",
+   "phase": "post",
+   "status": "skeleton",
+   "build_h_estimate": 4.0,
+   "compute_h": 0.3,
+   "lane": "cpu",
+   "done": "2026-12-29T07:31",
+   "note": "results_manifest.yaml, \\res macros with hashes, all tables/figures, REFORMS checklist"
+  }
+ ],
+ "eta_all_T1_T9_F1_F12": "2026-12-29T07:31",
+ "eta_hours_from_now": 38.8,
+ "build_h_total_estimate": 38.5,
+ "unblind_ask_at": "2026-12-27T16:43",
+ "excluded_blockers": [
+  "Variance decomposition, VideoMAE half (SAP \u00a710): 60 single-seed VideoMAE runs ~ 66 laptop GPU-h (measured 3.28 h per 3-seed run) or ~80 CU on Colab -> not attainable on the remaining budget; needs a user decision (descope amendment).",
+  "Variance decomposition, extractor stochasticity (flip-TTA re-extraction) and hardware (A100/L4 vs laptop): re-extraction / Colab time not budgeted -> user decision.",
+  "Privacy: gender-proxy and re-ID probes need gender / identity labels that none of the four datasets provide -> user decision (descope, or an external labelled set).",
+  "Error taxonomy: categorising errors needs a human look at the clips (Claude cannot watch videos reliably) -> the sheet is prepared; the user (or an annotator) fills it."
+ ]
+}

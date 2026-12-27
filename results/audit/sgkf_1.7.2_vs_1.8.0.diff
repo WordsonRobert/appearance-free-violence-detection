@@ -1,0 +1,37 @@
+4,6c4,6
+<     This cross-validation object is a variation of StratifiedKFold attempts to
+<     return stratified folds with non-overlapping groups. The folds are made by
+<     preserving the percentage of samples for each class in `y` in a binary or
+---
+>     This cross-validation object is a variation of :class:`StratifiedKFold` that
+>     attempts to return stratified folds with non-overlapping groups. The folds are made
+>     by preserving the percentage of samples for each class in `y` in a binary or
+17c17
+<     percentage of samples for each class as much as possible given the
+---
+>     percentage of samples from each class as much as possible given the
+40c40
+<         same y distribution, no global shuffle will be performed.
+---
+>         same `y` class distribution, no global shuffle will be performed.
+57c57
+<     >>> sgkf.get_n_splits(X, y)
+---
+>     >>> sgkf.get_n_splits()
+87c87
+<     * Mimic the behavior of StratifiedKFold as much as possible for trivial
+---
+>     * Mimic the behavior of :class:`StratifiedKFold` as much as possible for trivial
+95c95
+<       to GroupKFold.
+---
+>       to :class:`GroupKFold`.
+164c164,169
+<             rng.shuffle(y_counts_per_group)
+---
+>             perm = np.arange(len(groups_cnt))
+>             rng.shuffle(perm)
+>             y_counts_per_group = y_counts_per_group[perm]
+>             inv_perm = np.empty_like(perm)
+>             inv_perm[perm] = np.arange(perm.size)
+>             groups_inv = inv_perm[groups_inv]

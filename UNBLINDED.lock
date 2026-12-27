@@ -1,0 +1,16 @@
+{
+ "unblinded_at": "2026-12-27T10:38:20+00:00",
+ "user_approval_date": "2026-12-27",
+ "checks": {
+  "ledger": "ledger OK: 1413 entries, head c6393e0df13dd3cc59b488fb241bfb09704880dafb4631c3845a8a28491c5450",
+  "merkle_root": "70db3381682cf4fa6d554c3f78c19aa7bb42ced5f4eab85874abd82ed03581c2",
+  "n_leaves": 390,
+  "tag": "pre-unblind",
+  "tag_commit": "b7f44a711ccf60bc232eefe0d617dfa6bb38a8ec",
+  "head": "ef7c6d15d2841d72fdb0f14ab434f477a89360a4",
+  "g1_clean_sha256": "a269664dd7009e3e792629fb5b43200336afec9d6908c226e00f51e48aaefe1a"
+ },
+ "output": {
+  "results/unblinded/confirmatory.json": "ca5a2a65d37c5c2a798f25aba3fe0c258ee82b181f84c3c29d18cb59300c07b8"
+ }
+}

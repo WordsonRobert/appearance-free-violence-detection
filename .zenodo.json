@@ -1,0 +1,21 @@
+{
+ "title": "Appearance-free relational violence detection: code and audit trail",
+ "upload_type": "software",
+ "creators": [
+  {
+   "name": "Robert, Wordson",
+   "affiliation": "IISER Kolkata"
+  }
+ ],
+ "description": "Pre-registered rerun of geometry-only (boxes, 2D/3D keypoints, tracks) violence detection with sealed test predictions (committed Merkle root), hash-chained run ledger, and reviewer reproduction bundles. H1 comparator: videomae_b. See README.md.",
+ "license": "mit",
+ "keywords": [
+  "violence detection",
+  "graph neural networks",
+  "pose",
+  "pre-registration",
+  "reproducibility",
+  "domain generalization"
+ ],
+ "notes": "Code license MIT; data/results CC-BY-4.0."
+}

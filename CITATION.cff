@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this code or these artifacts, please cite them as below."
+title: "Appearance-free relational violence detection: rerun with sealed, pre-registered evaluation"
+authors:
+  - family-names: Robert
+    given-names: Wordson
+    affiliation: "Indian Institute of Science Education and Research (IISER) Kolkata"
+date-released: 2026-12-28
+commit: ffe6d0bdbf7599bd48748f8d9f1b4583d937e2d1

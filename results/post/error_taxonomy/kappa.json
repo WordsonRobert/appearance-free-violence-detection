@@ -1,0 +1,175 @@
+{
+ "n_items": 200,
+ "kappa_overall": 0.7196086983612686,
+ "percent_agreement": 0.775,
+ "kappa_by_protocol": {
+  "lodo:hockey": 0.8116169544740973,
+  "lodo:rlvs": 0.5566112430720507,
+  "lodo:rwf2000": 0.6781979082864038,
+  "lodo:scvd": 0.7934595524956971,
+  "rwf": 0.7293233082706767
+ },
+ "kappa_by_cell": {
+  "FN": 0.7451580020387361,
+  "FP": 0.6148290804044295,
+  "TN": 0.7254255903349808,
+  "TP": 0.7362250879249707
+ },
+ "rater_table": {
+  "BRIEF": {
+   "BRIEF": 7,
+   "CAMMOV": 0,
+   "CLEAR": 1,
+   "CONTACT": 0,
+   "DARK": 0,
+   "DETFAIL": 0,
+   "OCC": 2,
+   "OTHER": 0,
+   "SMALL": 0
+  },
+  "CAMMOV": {
+   "BRIEF": 0,
+   "CAMMOV": 8,
+   "CLEAR": 0,
+   "CONTACT": 2,
+   "DARK": 0,
+   "DETFAIL": 0,
+   "OCC": 0,
+   "OTHER": 0,
+   "SMALL": 1
+  },
+  "CLEAR": {
+   "BRIEF": 1,
+   "CAMMOV": 2,
+   "CLEAR": 66,
+   "CONTACT": 1,
+   "DARK": 0,
+   "DETFAIL": 0,
+   "OCC": 1,
+   "OTHER": 1,
+   "SMALL": 0
+  },
+  "CONTACT": {
+   "BRIEF": 0,
+   "CAMMOV": 0,
+   "CLEAR": 1,
+   "CONTACT": 9,
+   "DARK": 1,
+   "DETFAIL": 0,
+   "OCC": 0,
+   "OTHER": 0,
+   "SMALL": 1
+  },
+  "DARK": {
+   "BRIEF": 0,
+   "CAMMOV": 0,
+   "CLEAR": 0,
+   "CONTACT": 0,
+   "DARK": 5,
+   "DETFAIL": 0,
+   "OCC": 0,
+   "OTHER": 0,
+   "SMALL": 2
+  },
+  "DETFAIL": {
+   "BRIEF": 0,
+   "CAMMOV": 0,
+   "CLEAR": 3,
+   "CONTACT": 0,
+   "DARK": 1,
+   "DETFAIL": 8,
+   "OCC": 2,
+   "OTHER": 0,
+   "SMALL": 1
+  },
+  "OCC": {
+   "BRIEF": 3,
+   "CAMMOV": 0,
+   "CLEAR": 1,
+   "CONTACT": 0,
+   "DARK": 1,
+   "DETFAIL": 0,
+   "OCC": 28,
+   "OTHER": 0,
+   "SMALL": 3
+  },
+  "OTHER": {
+   "BRIEF": 3,
+   "CAMMOV": 0,
+   "CLEAR": 1,
+   "CONTACT": 1,
+   "DARK": 0,
+   "DETFAIL": 4,
+   "OCC": 0,
+   "OTHER": 7,
+   "SMALL": 0
+  },
+  "SMALL": {
+   "BRIEF": 0,
+   "CAMMOV": 0,
+   "CLEAR": 2,
+   "CONTACT": 1,
+   "DARK": 1,
+   "DETFAIL": 0,
+   "OCC": 0,
+   "OTHER": 0,
+   "SMALL": 17
+  }
+ },
+ "agreed_category_by_cell": {
+  "BRIEF": {
+   "FN": 5,
+   "FP": 0,
+   "TN": 2,
+   "TP": 0
+  },
+  "CAMMOV": {
+   "FN": 2,
+   "FP": 5,
+   "TN": 0,
+   "TP": 1
+  },
+  "CLEAR": {
+   "FN": 16,
+   "FP": 12,
+   "TN": 21,
+   "TP": 17
+  },
+  "CONTACT": {
+   "FN": 2,
+   "FP": 5,
+   "TN": 2,
+   "TP": 0
+  },
+  "DARK": {
+   "FN": 2,
+   "FP": 2,
+   "TN": 0,
+   "TP": 1
+  },
+  "DETFAIL": {
+   "FN": 1,
+   "FP": 2,
+   "TN": 1,
+   "TP": 4
+  },
+  "OCC": {
+   "FN": 10,
+   "FP": 0,
+   "TN": 1,
+   "TP": 17
+  },
+  "OTHER": {
+   "FN": 0,
+   "FP": 2,
+   "TN": 5,
+   "TP": 0
+  },
+  "SMALL": {
+   "FN": 2,
+   "FP": 6,
+   "TN": 8,
+   "TP": 1
+  }
+ }
+}

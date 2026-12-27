@@ -1,0 +1,236 @@
+{
+ "note": "post hoc, Family 4 exploratory",
+ "model": "cign3d",
+ "rows": [
+  {
+   "protocol": "lodo:hockey",
+   "train_frac": 0.1,
+   "n_train": 348.0,
+   "test_auroc": 0.537768,
+   "ci95": [
+    0.46791610596332106,
+    0.6304450317135264
+   ],
+   "run_id": "cign3d-L8-lodo_hockey-c3-lc10-543d2a576508"
+  },
+  {
+   "protocol": "lodo:hockey",
+   "train_frac": 0.25,
+   "n_train": 870.0,
+   "test_auroc": 0.506868,
+   "ci95": [
+    0.4089926082323377,
+    0.6605086329303638
+   ],
+   "run_id": "cign3d-L8-lodo_hockey-c3-lc25-0011537bc7ce"
+  },
+  {
+   "protocol": "lodo:hockey",
+   "train_frac": 0.5,
+   "n_train": 1742.0,
+   "test_auroc": 0.855936,
+   "ci95": [
+    0.7867481963346036,
+    0.8857520398209083
+   ],
+   "run_id": "cign3d-L8-lodo_hockey-c3-lc50-46501b5b6901"
+  },
+  {
+   "protocol": "lodo:hockey",
+   "train_frac": 1.0,
+   "n_train": NaN,
+   "test_auroc": 0.90696,
+   "ci95": [
+    0.8791090849639008,
+    0.9217205311154563
+   ],
+   "run_id": [
+    "cign3d-L8-lodo_hockey-tune-ff3015486459"
+   ]
+  },
+  {
+   "protocol": "lodo:rlvs",
+   "train_frac": 0.1,
+   "n_train": 264.0,
+   "test_auroc": 0.9156390562248996,
+   "ci95": [
+    0.8750660055673063,
+    0.9291650047050166
+   ],
+   "run_id": "cign3d-L8-lodo_rlvs-lc10-6b026cd88727"
+  },
+  {
+   "protocol": "lodo:rlvs",
+   "train_frac": 0.25,
+   "n_train": 661.0,
+   "test_auroc": 0.9144412650602409,
+   "ci95": [
+    0.8816718205606677,
+    0.9296360166061316
+   ],
+   "run_id": "cign3d-L8-lodo_rlvs-lc25-2c6982577b16"
+  },
+  {
+   "protocol": "lodo:rlvs",
+   "train_frac": 0.5,
+   "n_train": 1312.0,
+   "test_auroc": 0.9277996987951808,
+   "ci95": [
+    0.900455796266451,
+    0.9412006554882592
+   ],
+   "run_id": "cign3d-L8-lodo_rlvs-lc50-c8dbf9e8aa06"
+  },
+  {
+   "protocol": "lodo:rlvs",
+   "train_frac": 1.0,
+   "n_train": NaN,
+   "test_auroc": 0.9490145582329317,
+   "ci95": [
+    0.9242377668182452,
+    0.9596006748603342
+   ],
+   "run_id": [
+    "cign3d-L8-lodo_rlvs-tune-f01f86640788"
+   ]
+  },
+  {
+   "protocol": "lodo:rwf2000",
+   "train_frac": 0.1,
+   "n_train": 299.0,
+   "test_auroc": 0.7383053494728622,
+   "ci95": [
+    0.6626332740647547,
+    0.7833138880009349
+   ],
+   "run_id": "cign3d-L8-lodo_rwf2000-c2-lc10-b2301f510232"
+  },
+  {
+   "protocol": "lodo:rwf2000",
+   "train_frac": 0.25,
+   "n_train": 746.0,
+   "test_auroc": 0.8173760249902382,
+   "ci95": [
+    0.7542006815355382,
+    0.8558449145451608
+   ],
+   "run_id": "cign3d-L8-lodo_rwf2000-c2-lc25-0fb0c02002fb"
+  },
+  {
+   "protocol": "lodo:rwf2000",
+   "train_frac": 0.5,
+   "n_train": 1494.0,
+   "test_auroc": 0.8378758297540023,
+   "ci95": [
+    0.7804997984160783,
+    0.8772981458185645
+   ],
+   "run_id": "cign3d-L8-lodo_rwf2000-c2-lc50-f17004597439"
+  },
+  {
+   "protocol": "lodo:rwf2000",
+   "train_frac": 1.0,
+   "n_train": NaN,
+   "test_auroc": 0.8585708707536118,
+   "ci95": [
+    0.8058281756557619,
+    0.8933591489172251
+   ],
+   "run_id": [
+    "cign3d-L8-lodo_rwf2000-tune-3168d25298f4"
+   ]
+  },
+  {
+   "protocol": "lodo:scvd",
+   "train_frac": 0.1,
+   "n_train": 393.0,
+   "test_auroc": 0.6775154457193292,
+   "ci95": [
+    0.5939985588947911,
+    0.7522342083821693
+   ],
+   "run_id": "cign3d-L8-lodo_scvd-lc10-61c95600761c"
+  },
+  {
+   "protocol": "lodo:scvd",
+   "train_frac": 0.25,
+   "n_train": 986.0,
+   "test_auroc": 0.7150755124056095,
+   "ci95": [
+    0.635524921105572,
+    0.7762296398096539
+   ],
+   "run_id": "cign3d-L8-lodo_scvd-lc25-8fef5fbef6c8"
+  },
+  {
+   "protocol": "lodo:scvd",
+   "train_frac": 0.5,
+   "n_train": 1962.0,
+   "test_auroc": 0.7430739433166618,
+   "ci95": [
+    0.6709278947795687,
+    0.7977008216564138
+   ],
+   "run_id": "cign3d-L8-lodo_scvd-lc50-e9a4a4b3a55e"
+  },
+  {
+   "protocol": "lodo:scvd",
+   "train_frac": 1.0,
+   "n_train": NaN,
+   "test_auroc": 0.7410145140727665,
+   "ci95": [
+    0.6561499965897454,
+    0.8020625925049909
+   ],
+   "run_id": [
+    "cign3d-L8-lodo_scvd-tune-7db0671af96e"
+   ]
+  },
+  {
+   "protocol": "rwf",
+   "train_frac": 0.1,
+   "n_train": 136.0,
+   "test_auroc": 0.829775,
+   "ci95": [
+    0.7492084691025175,
+    0.8745670539761774
+   ],
+   "run_id": "cign3d-L8-rwf-c3-lc10-b8e065639a76"
+  },
+  {
+   "protocol": "rwf",
+   "train_frac": 0.25,
+   "n_train": 338.0,
+   "test_auroc": 0.815975,
+   "ci95": [
+    0.7390821607208724,
+    0.8656319881282489
+   ],
+   "run_id": "cign3d-L8-rwf-c3-lc25-d3b286732d56"
+  },
+  {
+   "protocol": "rwf",
+   "train_frac": 0.5,
+   "n_train": 676.0,
+   "test_auroc": 0.9265,
+   "ci95": [
+    0.8760538575497533,
+    0.9518729236888784
+   ],
+   "run_id": "cign3d-L8-rwf-c3-lc50-f4f08b89ff08"
+  },
+  {
+   "protocol": "rwf",
+   "train_frac": 1.0,
+   "n_train": NaN,
+   "test_auroc": 0.9413125,
+   "ci95": [
+    0.9031224428177068,
+    0.9632836379701974
+   ],
+   "run_id": [
+    "cign3d-L8-rwf-tune-9f6931de1d89"
+   ]
+  }
+ ]
+}

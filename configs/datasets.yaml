@@ -1,0 +1,22 @@
+# Dataset sources and terms (human-entered facts about provenance; all hashes/counts are computed by scripts/provenance.py)
+rwf2000:
+  source: "https://www.kaggle.com/datasets/vulamnguyen/rwf2000 (third-party Kaggle mirror; user-authorized, D-001)"
+  official: "https://github.com/mchengny/RWF2000-Video-Database-for-Violence-Detection (agreement form)"
+  terms: "Official terms: signed agreement, no redistribution. No agreement signed (D-006). Treated as private; never redistributed."
+  archive: "RWF-2000.zip"
+  raw: "data/raw/rwf2000"
+rlvs:
+  source: "https://www.kaggle.com/datasets/mohamedmustafa/real-life-violence-situations-dataset (dataset authors' upload)"
+  terms: "See Kaggle page licence; research use; not redistributed."
+  archive: "data/archives/real-life-violence-situations-dataset.zip"
+  raw: "data/raw/rlvs"
+scvd:
+  source: "https://www.kaggle.com/datasets/toluwaniaremu/smartcity-cctv-violence-detection-dataset-scvd (dataset author's upload)"
+  terms: "See Kaggle page licence; research use; not redistributed. Version SCVD_converted (D-009)."
+  archive: "data/archives/smartcity-cctv-violence-detection-dataset-scvd.zip"
+  raw: "data/raw/scvd"
+hockey:
+  source: "https://www.kaggle.com/datasets/yassershrief/hockey-fight-vidoes (third-party re-upload; user-approved, D-020)"
+  terms: "Original: Bermejo Nievas et al. 2011."
+  archive: "data/archives/hockey-fight-vidoes.zip"
+  raw: "data/raw/hockey"

@@ -1,0 +1,12 @@
+{
+ "height_tertiles": [
+  0.3044270787920271,
+  0.5353247193186217
+ ],
+ "kpconf_tertiles": [
+  0.5064200678945103,
+  0.6035921086025777
+ ],
+ "persons_bins": "median persons/frame <0.5,<1.5,<2.5,>=2.5",
+ "detfail": "fraction of sampled frames with >=1 person < 0.5"
+}

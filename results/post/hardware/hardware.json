@@ -1,0 +1,135 @@
+{
+ "note": "post hoc, descriptive only (A-004 Q10 b); no new compute",
+ "rows": [
+  {
+   "family": "cign2d",
+   "train_hw": "unknown",
+   "predict_hw": "laptop RTX 4050",
+   "cross_hardware": true,
+   "n_runs": 15,
+   "max_abs_diff_median": 2.384185791015625e-07,
+   "max_abs_diff_max": 3.129243850708008e-07,
+   "mean_abs_diff_median": null
+  },
+  {
+   "family": "cign3d",
+   "train_hw": "unknown",
+   "predict_hw": "laptop RTX 4050",
+   "cross_hardware": true,
+   "n_runs": 60,
+   "max_abs_diff_median": 2.980232238769531e-07,
+   "max_abs_diff_max": 1.0728836059570312e-06,
+   "mean_abs_diff_median": null
+  },
+  {
+   "family": "deepsets",
+   "train_hw": "unknown",
+   "predict_hw": "laptop RTX 4050",
+   "cross_hardware": true,
+   "n_runs": 15,
+   "max_abs_diff_median": 3.2782554626464844e-07,
+   "max_abs_diff_max": 5.364418029785156e-07,
+   "mean_abs_diff_median": null
+  },
+  {
+   "family": "l0",
+   "train_hw": "unknown",
+   "predict_hw": "laptop RTX 4050",
+   "cross_hardware": true,
+   "n_runs": 61,
+   "max_abs_diff_median": 0.0,
+   "max_abs_diff_max": 0.0,
+   "mean_abs_diff_median": null
+  },
+  {
+   "family": "mnv2_bilstm",
+   "train_hw": "L4",
+   "predict_hw": "L4",
+   "cross_hardware": false,
+   "n_runs": 17,
+   "max_abs_diff_median": 0.06625497341156006,
+   "max_abs_diff_max": 0.1783476173877716,
+   "mean_abs_diff_median": 0.004528109658115763
+  },
+  {
+   "family": "mnv2_bilstm",
+   "train_hw": "L4",
+   "predict_hw": "laptop RTX 4050",
+   "cross_hardware": true,
+   "n_runs": 4,
+   "max_abs_diff_median": 0.046355172991752625,
+   "max_abs_diff_max": 0.052882879972457886,
+   "mean_abs_diff_median": 0.004990313940636387
+  },
+  {
+   "family": "pg",
+   "train_hw": "unknown",
+   "predict_hw": "laptop RTX 4050",
+   "cross_hardware": true,
+   "n_runs": 104,
+   "max_abs_diff_median": 1.7881393432617188e-07,
+   "max_abs_diff_max": 3.5762786865234375e-07,
+   "mean_abs_diff_median": null
+  },
+  {
+   "family": "stgcnpp",
+   "train_hw": "laptop RTX 4050",
+   "predict_hw": "laptop RTX 4050",
+   "cross_hardware": false,
+   "n_runs": 21,
+   "max_abs_diff_median": 0.001972019672393799,
+   "max_abs_diff_max": 0.005466759204864502,
+   "mean_abs_diff_median": 0.00023627554526831142
+  },
+  {
+   "family": "videomae_b",
+   "train_hw": "L4",
+   "predict_hw": "L4",
+   "cross_hardware": false,
+   "n_runs": 2,
+   "max_abs_diff_median": 0.014372244477272034,
+   "max_abs_diff_max": 0.019203007221221924,
+   "mean_abs_diff_median": 0.0005391674589925183
+  },
+  {
+   "family": "videomae_b",
+   "train_hw": "L4",
+   "predict_hw": "laptop RTX 4050",
+   "cross_hardware": true,
+   "n_runs": 5,
+   "max_abs_diff_median": 0.012378334999084473,
+   "max_abs_diff_max": 0.023093774914741516,
+   "mean_abs_diff_median": 0.00047684456950538163
+  },
+  {
+   "family": "videomae_b",
+   "train_hw": "laptop RTX 4050",
+   "predict_hw": "L4",
+   "cross_hardware": true,
+   "n_runs": 12,
+   "max_abs_diff_median": 0.015004217624664307,
+   "max_abs_diff_max": 0.030495941638946533,
+   "mean_abs_diff_median": 0.0004076597243370992
+  },
+  {
+   "family": "videomae_b",
+   "train_hw": "laptop RTX 4050",
+   "predict_hw": "laptop RTX 4050",
+   "cross_hardware": false,
+   "n_runs": 2,
+   "max_abs_diff_median": 0.018630176782608032,
+   "max_abs_diff_max": 0.03055018186569214,
+   "mean_abs_diff_median": 0.0004476907101556341
+  },
+  {
+   "family": "x3d_s",
+   "train_hw": "laptop RTX 4050",
+   "predict_hw": "laptop RTX 4050",
+   "cross_hardware": false,
+   "n_runs": 21,
+   "max_abs_diff_median": 0.049420326948165894,
+   "max_abs_diff_max": 0.07453718781471252,
+   "mean_abs_diff_median": 0.0016372998758759892
+  }
+ ]
+}

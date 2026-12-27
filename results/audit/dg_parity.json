@@ -1,0 +1,51 @@
+{
+ "code": {
+  "MNv2BiLSTM": {
+   "mixstyle_in_forward": true
+  },
+  "VideoMAEB": {
+   "mixstyle_in_forward": true
+  },
+  "X3DS": {
+   "mixstyle_in_forward": true
+  },
+  "train_augmentation_flip_and_crop": true
+ },
+ "ledger": {
+  "videomae_b|rwf": {
+   "runs": 9,
+   "dro_true": 0,
+   "eta_0.01": 9
+  },
+  "x3d_s|rwf": {
+   "runs": 11,
+   "dro_true": 0,
+   "eta_0.01": 11
+  },
+  "mnv2_bilstm|rwf": {
+   "runs": 7,
+   "dro_true": 0,
+   "eta_0.01": 7
+  },
+  "x3d_s|lodo": {
+   "runs": 16,
+   "dro_true": 16,
+   "eta_0.01": 16
+  },
+  "x3d_s|ilodo": {
+   "runs": 12,
+   "dro_true": 0,
+   "eta_0.01": 12
+  },
+  "mnv2_bilstm|lodo": {
+   "runs": 16,
+   "dro_true": 16,
+   "eta_0.01": 16
+  },
+  "videomae_b|lodo": {
+   "runs": 9,
+   "dro_true": 9,
+   "eta_0.01": 9
+  }
+ }
+}

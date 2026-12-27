@@ -1,0 +1,247 @@
+{
+ "note": "post hoc, Family 4 exploratory; one-at-a-time (A-004 Q9)",
+ "model": "cign3d",
+ "protocol": "rwf",
+ "sources": {
+  "dropout": {
+   "n_levels": 10,
+   "test_auroc_mean": 0.9205375000000002,
+   "test_auroc_sd": 0.013299353837687005,
+   "test_auroc_var": 0.00017687281250000004,
+   "val_auroc_sd": 0.0062592924884171475,
+   "levels": [
+    {
+     "level": 0,
+     "test_auroc": 0.936075,
+     "val_auroc": 0.937267
+    },
+    {
+     "level": 1,
+     "test_auroc": 0.9063,
+     "val_auroc": 0.941304
+    },
+    {
+     "level": 2,
+     "test_auroc": 0.9125,
+     "val_auroc": 0.935792
+    },
+    {
+     "level": 3,
+     "test_auroc": 0.90725,
+     "val_auroc": 0.94309
+    },
+    {
+     "level": 4,
+     "test_auroc": 0.914975,
+     "val_auroc": 0.934161
+    },
+    {
+     "level": 5,
+     "test_auroc": 0.919975,
+     "val_auroc": 0.95427
+    },
+    {
+     "level": 6,
+     "test_auroc": 0.9269,
+     "val_auroc": 0.939363
+    },
+    {
+     "level": 7,
+     "test_auroc": 0.9413,
+     "val_auroc": 0.936724
+    },
+    {
+     "level": 8,
+     "test_auroc": 0.90585,
+     "val_auroc": 0.934938
+    },
+    {
+     "level": 9,
+     "test_auroc": 0.93425,
+     "val_auroc": 0.932764
+    }
+   ],
+   "share_of_summed_test_variance": 0.26779317619851345
+  },
+  "init": {
+   "n_levels": 10,
+   "test_auroc_mean": 0.9160300000000001,
+   "test_auroc_sd": 0.016636718092487117,
+   "test_auroc_var": 0.0002767803888888881,
+   "val_auroc_sd": 0.008935465912120456,
+   "levels": [
+    {
+     "level": 0,
+     "test_auroc": 0.936075,
+     "val_auroc": 0.937267
+    },
+    {
+     "level": 1,
+     "test_auroc": 0.9284,
+     "val_auroc": 0.933851
+    },
+    {
+     "level": 2,
+     "test_auroc": 0.888525,
+     "val_auroc": 0.942158
+    },
+    {
+     "level": 3,
+     "test_auroc": 0.89785,
+     "val_auroc": 0.912811
+    },
+    {
+     "level": 4,
+     "test_auroc": 0.924225,
+     "val_auroc": 0.923292
+    },
+    {
+     "level": 5,
+     "test_auroc": 0.913525,
+     "val_auroc": 0.929503
+    },
+    {
+     "level": 6,
+     "test_auroc": 0.924175,
+     "val_auroc": 0.933152
+    },
+    {
+     "level": 7,
+     "test_auroc": 0.928275,
+     "val_auroc": 0.93191
+    },
+    {
+     "level": 8,
+     "test_auroc": 0.925075,
+     "val_auroc": 0.917469
+    },
+    {
+     "level": 9,
+     "test_auroc": 0.894175,
+     "val_auroc": 0.929115
+    }
+   ],
+   "share_of_summed_test_variance": 0.41905761774447425
+  },
+  "order": {
+   "n_levels": 10,
+   "test_auroc_mean": 0.9273700000000001,
+   "test_auroc_sd": 0.009666047393956951,
+   "test_auroc_var": 9.343247222222196e-05,
+   "val_auroc_sd": 0.00811204923349623,
+   "levels": [
+    {
+     "level": 0,
+     "test_auroc": 0.936075,
+     "val_auroc": 0.937267
+    },
+    {
+     "level": 1,
+     "test_auroc": 0.9449,
+     "val_auroc": 0.928416
+    },
+    {
+     "level": 2,
+     "test_auroc": 0.928375,
+     "val_auroc": 0.943012
+    },
+    {
+     "level": 3,
+     "test_auroc": 0.930975,
+     "val_auroc": 0.947127
+    },
+    {
+     "level": 4,
+     "test_auroc": 0.9301,
+     "val_auroc": 0.946739
+    },
+    {
+     "level": 5,
+     "test_auroc": 0.921275,
+     "val_auroc": 0.935326
+    },
+    {
+     "level": 6,
+     "test_auroc": 0.917825,
+     "val_auroc": 0.951786
+    },
+    {
+     "level": 7,
+     "test_auroc": 0.9108,
+     "val_auroc": 0.944177
+    },
+    {
+     "level": 8,
+     "test_auroc": 0.930725,
+     "val_auroc": 0.955047
+    },
+    {
+     "level": 9,
+     "test_auroc": 0.92265,
+     "val_auroc": 0.937112
+    }
+   ],
+   "share_of_summed_test_variance": 0.14146085055592245
+  },
+  "split": {
+   "n_levels": 10,
+   "test_auroc_mean": 0.913875,
+   "test_auroc_sd": 0.010648813183741298,
+   "test_auroc_var": 0.0001133972222222225,
+   "val_auroc_sd": 0.01639095300903656,
+   "levels": [
+    {
+     "level": 0,
+     "test_auroc": 0.927725,
+     "val_auroc": 0.901396
+    },
+    {
+     "level": 1,
+     "test_auroc": 0.921725,
+     "val_auroc": 0.930989
+    },
+    {
+     "level": 2,
+     "test_auroc": 0.91495,
+     "val_auroc": 0.925078
+    },
+    {
+     "level": 3,
+     "test_auroc": 0.909275,
+     "val_auroc": 0.932189
+    },
+    {
+     "level": 4,
+     "test_auroc": 0.88845,
+     "val_auroc": 0.903843
+    },
+    {
+     "level": 5,
+     "test_auroc": 0.912,
+     "val_auroc": 0.913338
+    },
+    {
+     "level": 6,
+     "test_auroc": 0.915175,
+     "val_auroc": 0.955274
+    },
+    {
+     "level": 7,
+     "test_auroc": 0.922775,
+     "val_auroc": 0.936219
+    },
+    {
+     "level": 8,
+     "test_auroc": 0.91075,
+     "val_auroc": 0.912453
+    },
+    {
+     "level": 9,
+     "test_auroc": 0.915925,
+     "val_auroc": 0.919722
+    }
+   ],
+   "share_of_summed_test_variance": 0.17168835550108982
+  }
+ }
+}

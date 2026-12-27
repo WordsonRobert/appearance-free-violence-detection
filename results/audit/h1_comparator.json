@@ -1,0 +1,158 @@
+{
+ "per_model": {
+  "mnv2_bilstm": {
+   "rwf": {
+    "selected": "c3",
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "val_auroc_seed_avg": 0.927
+   },
+   "lodo:rwf2000": {
+    "selected": "c4",
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "val_auroc_seed_avg": 0.9855
+   },
+   "lodo:rlvs": {
+    "selected": "c4",
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "val_auroc_seed_avg": 0.9401
+   },
+   "lodo:hockey": {
+    "selected": "c1",
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "val_auroc_seed_avg": 0.9462
+   },
+   "lodo:scvd": {
+    "selected": "c4",
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "val_auroc_seed_avg": 0.9679
+   },
+   "mean_lodo_val_auroc": 0.9599
+  },
+  "x3d_s": {
+   "rwf": {
+    "selected": "c4",
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "val_auroc_seed_avg": 0.9696
+   },
+   "lodo:rwf2000": {
+    "selected": "c1",
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "val_auroc_seed_avg": 0.997
+   },
+   "lodo:rlvs": {
+    "selected": "c3",
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "val_auroc_seed_avg": 0.9807
+   },
+   "lodo:hockey": {
+    "selected": "c3",
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "val_auroc_seed_avg": 0.9846
+   },
+   "lodo:scvd": {
+    "selected": "c4",
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "val_auroc_seed_avg": 0.9873
+   },
+   "mean_lodo_val_auroc": 0.9874
+  },
+  "videomae_b": {
+   "rwf": {
+    "selected": "c2",
+    "seeds": [
+     0,
+     1,
+     2,
+     3,
+     4
+    ],
+    "val_auroc_seed_avg": 0.9873
+   },
+   "lodo:rwf2000": {
+    "selected": "c2",
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "val_auroc_seed_avg": 0.9994
+   },
+   "lodo:rlvs": {
+    "selected": "c2",
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "val_auroc_seed_avg": 0.9867
+   },
+   "lodo:hockey": {
+    "selected": "c2",
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "val_auroc_seed_avg": 0.9866
+   },
+   "lodo:scvd": {
+    "selected": "c2",
+    "seeds": [
+     0,
+     1,
+     2
+    ],
+    "val_auroc_seed_avg": 0.9883
+   },
+   "mean_lodo_val_auroc": 0.9903
+  }
+ },
+ "missing": [],
+ "status": "complete",
+ "h1_comparator": "videomae_b",
+ "h2_best_pixel_rwf": "videomae_b"
+}

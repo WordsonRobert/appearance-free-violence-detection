@@ -1,0 +1,64 @@
+{
+ "model": "mnv2_bilstm",
+ "spec": "occlusion:2",
+ "results": {
+  "rwf": {
+   "auroc": 0.8465125,
+   "ci95": [
+    0.7924631797012037,
+    0.9000352008758568
+   ],
+   "n": 400,
+   "n_boot": 1000,
+   "k_seeds": 1,
+   "run_id": "px-mnv2_bilstm-rwf-c3-3927de75e0e1"
+  },
+  "lodo:rwf2000": {
+   "auroc": 0.7688142652609657,
+   "ci95": [
+    0.6915239336281593,
+    0.843367804385232
+   ],
+   "n": 392,
+   "n_boot": 1000,
+   "k_seeds": 1,
+   "run_id": "px-mnv2_bilstm-lodo_rwf2000-c4-0fada0b95230"
+  },
+  "lodo:rlvs": {
+   "auroc": 0.9166244979919679,
+   "ci95": [
+    0.8963057990584561,
+    0.934828617588332
+   ],
+   "n": 1996,
+   "n_boot": 1000,
+   "k_seeds": 1,
+   "run_id": "px-mnv2_bilstm-lodo_rlvs-c4-33da5634016c"
+  },
+  "lodo:hockey": {
+   "auroc": 0.83421,
+   "ci95": [
+    0.8097913807639147,
+    0.8575966660154066
+   ],
+   "n": 1000,
+   "n_boot": 1000,
+   "k_seeds": 1,
+   "run_id": "px-mnv2_bilstm-lodo_hockey-2f084a555550"
+  },
+  "lodo:scvd": {
+   "auroc": 0.6289104638619202,
+   "ci95": [
+    0.5242195253292221,
+    0.7147760661817144
+   ],
+   "n": 404,
+   "n_boot": 1000,
+   "k_seeds": 1,
+   "run_id": "px-mnv2_bilstm-lodo_scvd-c4-9198045d13bb"
+  },
+  "P2_mean_lodo_auroc": 0.7871398067787135
+ },
+ "seconds": 100.5,
+ "note": "POST HOC, exploratory (Family 4; image corruptions); seed-0 checkpoint only (pre-declared subset)"
+}

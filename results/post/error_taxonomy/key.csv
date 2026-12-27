@@ -1,0 +1,201 @@
+item_id,clip_id,protocol,label,prediction,cell,score,n_in_cell,path,file
+E0001,rwf2000:44436b4eda5ddf6e,rwf,1,1,TP,0.9796396891276041,176,val/Fight/trtrhrt_1049.avi,scratch/error_clips/E0001.avi
+E0002,rwf2000:c6da017ef4869c7b,lodo:rwf2000,1,1,TP,0.9867920279502869,158,val/Fight/39BFeYnbu-I_8.avi,scratch/error_clips/E0002.avi
+E0003,scvd:dd30f3e1d3e4ca79,lodo:scvd,1,1,TP,0.9665354688962301,122,SCVD/SCVD_converted/Test/Weaponized/t_w017_converted.avi,scratch/error_clips/E0003.avi
+E0004,rlvs:9ffe4d336be3b12b,lodo:rlvs,0,1,FP,0.7604950269063314,299,Real Life Violence Dataset/NonViolence/NV_461.mp4,scratch/error_clips/E0004.mp4
+E0005,hockey:eea4d4864c5c83d0,lodo:hockey,0,0,TN,0.032121427376599364,457,data/no364_xvid.avi,scratch/error_clips/E0005.avi
+E0006,rlvs:721746a5de4c20e6,lodo:rlvs,0,0,TN,0.005416349342946584,701,Real Life Violence Dataset/NonViolence/NV_242.mp4,scratch/error_clips/E0006.mp4
+E0007,rwf2000:73423b11318acaa8,lodo:rwf2000,0,1,FP,0.8618448376655579,41,val/NonFight/GXvqyqYi_0.avi,scratch/error_clips/E0007.avi
+E0008,rwf2000:615b4cccf8e12397,rwf,0,1,FP,0.5017225270469984,37,val/NonFight/ZCUy99AN_0.avi,scratch/error_clips/E0008.avi
+E0009,rlvs:e59f17d6b007c13b,lodo:rlvs,0,1,FP,0.7165051599343618,299,Real Life Violence Dataset/NonViolence/NV_951.mp4,scratch/error_clips/E0009.mp4
+E0010,rwf2000:367c9c35c0f08147,rwf,0,1,FP,0.4649405951301257,37,val/NonFight/RIXaF_TkLlU_1.avi,scratch/error_clips/E0010.avi
+E0011,rwf2000:460a105992d7fede,rwf,1,1,TP,0.9152190486590067,176,val/Fight/g-qjkePEXQA_0.avi,scratch/error_clips/E0011.avi
+E0012,rlvs:fa15c9281c2665f0,lodo:rlvs,0,0,TN,0.03811031678924337,701,Real Life Violence Dataset/NonViolence/NV_637.mp4,scratch/error_clips/E0012.mp4
+E0013,rlvs:07956215610e7578,lodo:rlvs,0,1,FP,0.7374515334765116,299,Real Life Violence Dataset/NonViolence/NV_540.mp4,scratch/error_clips/E0013.mp4
+E0014,rlvs:cae61290a088fe3a,lodo:rlvs,1,1,TP,0.9989859064420065,974,Real Life Violence Dataset/Violence/V_143.mp4,scratch/error_clips/E0014.mp4
+E0015,rwf2000:740b1c19cf3bf8ba,lodo:rwf2000,0,0,TN,0.16280725666244203,156,val/NonFight/NYvOWjLU_0.avi,scratch/error_clips/E0015.avi
+E0016,rwf2000:c1cf23f06334aff7,lodo:rwf2000,0,0,TN,0.004966231373449166,156,val/NonFight/utRmPckr_0.avi,scratch/error_clips/E0016.avi
+E0017,scvd:ae968c13841a10d9,lodo:scvd,1,0,FN,0.25424296222627163,84,SCVD/SCVD_converted/Train/Violence/v084_converted.avi,scratch/error_clips/E0017.avi
+E0018,rwf2000:367c9c35c0f08147,lodo:rwf2000,0,1,FP,0.9165369669596354,41,val/NonFight/RIXaF_TkLlU_1.avi,scratch/error_clips/E0018.avi
+E0019,rwf2000:030f1aa8273a868c,rwf,1,0,FN,0.1809497525294622,24,val/Fight/YDOJvzChqSg_2.avi,scratch/error_clips/E0019.avi
+E0020,hockey:b477d0868a2e7c75,lodo:hockey,1,0,FN,0.46875197688738507,146,data/fi260_xvid.avi,scratch/error_clips/E0020.avi
+E0021,rlvs:911a2d52659d80d4,lodo:rlvs,0,1,FP,0.5230285214881102,299,Real Life Violence Dataset/NonViolence/NV_169.mp4,scratch/error_clips/E0021.mp4
+E0022,rwf2000:01f2e19be4f29fa8,rwf,1,1,TP,0.6772088011105856,176,val/Fight/I-QiUMPTWNE_2.avi,scratch/error_clips/E0022.avi
+E0023,rlvs:b89b642f2532b996,lodo:rlvs,0,1,FP,0.9865410725275675,299,Real Life Violence Dataset/NonViolence/NV_476.mp4,scratch/error_clips/E0023.mp4
+E0024,rwf2000:9d64b4b98772b13f,lodo:rwf2000,0,1,FP,0.5899027734994888,41,val/NonFight/7gLKFV5voOg_0.avi,scratch/error_clips/E0024.avi
+E0025,rwf2000:b54e6089d358cfdb,lodo:rwf2000,1,1,TP,0.7480748097101847,158,val/Fight/SDFDSSDF_972.avi,scratch/error_clips/E0025.avi
+E0026,rwf2000:8dabe18d921b0df5,rwf,1,1,TP,0.7430297136306763,176,val/Fight/JECBfnp2ZXc_6.avi,scratch/error_clips/E0026.avi
+E0027,rwf2000:8aa760d6eefe55fe,rwf,0,0,TN,0.028132805755982798,163,val/NonFight/MxkTo5F-nvU_0.avi,scratch/error_clips/E0027.avi
+E0028,scvd:44a170f47a2424ed,lodo:scvd,1,1,TP,0.9942718942960104,122,SCVD/SCVD_converted/Train/Violence/v056_converted.avi,scratch/error_clips/E0028.avi
+E0029,rwf2000:fb4252be10939ded,rwf,0,0,TN,0.0032952250718759992,163,val/NonFight/qaAclucigpY_1.avi,scratch/error_clips/E0029.avi
+E0030,hockey:4a54c6711c1315a9,lodo:hockey,1,1,TP,0.7057551145553589,354,data/fi263_xvid.avi,scratch/error_clips/E0030.avi
+E0031,rwf2000:45f770f28670cd10,lodo:rwf2000,1,0,FN,0.058735661713096,37,val/Fight/etyiEs3j8x8_3.avi,scratch/error_clips/E0031.avi
+E0032,rlvs:853612caf3d3c806,lodo:rlvs,1,0,FN,0.3802924727400144,22,Real Life Violence Dataset/Violence/V_7.mp4,scratch/error_clips/E0032.mp4
+E0033,scvd:f7e64819fda25d32,lodo:scvd,0,1,FP,0.8739936550458273,48,SCVD/SCVD_converted/Train/Normal/n183_converted.avi,scratch/error_clips/E0033.avi
+E0034,hockey:a520c0a324a0f261,lodo:hockey,1,1,TP,0.8523934086163839,354,data/fi9_xvid.avi,scratch/error_clips/E0034.avi
+E0035,rlvs:0c4ca67556a2f104,lodo:rlvs,0,0,TN,0.4020329713821411,701,Real Life Violence Dataset/NonViolence/NV_577.mp4,scratch/error_clips/E0035.mp4
+E0036,rlvs:e6ccb7c08f1f5305,lodo:rlvs,1,1,TP,0.99648650487264,974,Real Life Violence Dataset/Violence/V_50.mp4,scratch/error_clips/E0036.mp4
+E0037,rwf2000:5f464ed2713c1c68,rwf,1,0,FN,0.11917565762996674,24,val/Fight/7gLKFV5voOg_1.avi,scratch/error_clips/E0037.avi
+E0038,rwf2000:80abc53525e2351d,lodo:rwf2000,1,1,TP,0.9967504342397054,158,val/Fight/y_vX9FtjLaQ_1.avi,scratch/error_clips/E0038.avi
+E0039,rwf2000:9c6e2a64ded17ed2,lodo:rwf2000,1,1,TP,0.9492305119832357,158,val/Fight/FXC43fACfPc_0.avi,scratch/error_clips/E0039.avi
+E0040,rwf2000:3d6160836685076c,lodo:rwf2000,1,1,TP,0.5598611632982889,158,val/Fight/XM0NI7ZmwWM_1.avi,scratch/error_clips/E0040.avi
+E0041,rwf2000:d0198722ca80e49d,rwf,0,0,TN,0.3341091300050418,163,val/NonFight/8tWVjrUW_0.avi,scratch/error_clips/E0041.avi
+E0042,rlvs:d1da2afbf4ffb07e,lodo:rlvs,0,1,FP,0.759801040093104,299,Real Life Violence Dataset/NonViolence/NV_345.mp4,scratch/error_clips/E0042.mp4
+E0043,scvd:4e8bedcb1f7970d7,lodo:scvd,0,0,TN,0.03592531320949396,150,SCVD/SCVD_converted/Train/Normal/n134_converted.avi,scratch/error_clips/E0043.avi
+E0044,rwf2000:fdb9e2d7c41245b9,lodo:rwf2000,1,1,TP,0.49781433772295713,158,val/Fight/0Ow4cotKOuw_2.avi,scratch/error_clips/E0044.avi
+E0045,rwf2000:e25ac9062130c593,lodo:rwf2000,1,1,TP,0.8594632148742676,158,val/Fight/g6jdqkcdgqk_1.avi,scratch/error_clips/E0045.avi
+E0046,rlvs:97bf9c99784f7c2e,lodo:rlvs,0,0,TN,0.0024573403012861186,701,Real Life Violence Dataset/NonViolence/NV_870.avi,scratch/error_clips/E0046.avi
+E0047,hockey:3059a48d088f695c,lodo:hockey,0,1,FP,0.7281912565231323,43,data/no140_xvid.avi,scratch/error_clips/E0047.avi
+E0048,rlvs:cf48b9ff1ed8c1fe,lodo:rlvs,1,1,TP,0.9329615036646525,974,Real Life Violence Dataset/Violence/V_33.mp4,scratch/error_clips/E0048.mp4
+E0049,rwf2000:a4dfcffde87924c6,lodo:rwf2000,0,1,FP,0.5103561375290155,41,val/NonFight/6Rl7q_kXYbg_0.avi,scratch/error_clips/E0049.avi
+E0050,hockey:d86348ee936366b7,lodo:hockey,1,1,TP,0.7518480718135834,354,data/fi366_xvid.avi,scratch/error_clips/E0050.avi
+E0051,rlvs:3c592d59642dc02d,lodo:rlvs,0,1,FP,0.9968898892402649,299,Real Life Violence Dataset/NonViolence/NV_489.mp4,scratch/error_clips/E0051.mp4
+E0052,rwf2000:0633594f6c4dfb81,rwf,1,0,FN,0.3518991321325302,24,val/Fight/TYRFDVD_1109.avi,scratch/error_clips/E0052.avi
+E0053,rwf2000:b7a48e049e6c2fe2,rwf,0,0,TN,0.13202367971340814,163,val/NonFight/JOMXfA1R_0.avi,scratch/error_clips/E0053.avi
+E0054,rlvs:0eff6c27a9291692,lodo:rlvs,1,0,FN,0.3721138536930084,22,Real Life Violence Dataset/Violence/V_355.mp4,scratch/error_clips/E0054.mp4
+E0055,rwf2000:dca9156eb1349287,rwf,0,1,FP,0.9539589087168375,37,val/NonFight/2lrARl7utL4_1.avi,scratch/error_clips/E0055.avi
+E0056,rlvs:4f668d791e12aa62,lodo:rlvs,0,0,TN,0.19771357827509442,701,Real Life Violence Dataset/NonViolence/NV_598.mp4,scratch/error_clips/E0056.mp4
+E0057,rwf2000:e151099f0b03533d,rwf,0,0,TN,0.019221023607921477,163,val/NonFight/cw8fPfUL_0.avi,scratch/error_clips/E0057.avi
+E0058,rwf2000:5b4f8cc26db35ec9,lodo:rwf2000,0,1,FP,0.8294121424357096,41,val/NonFight/Wq0BuA8GM84_1.avi,scratch/error_clips/E0058.avi
+E0059,scvd:71e360a2a57d3f3b,lodo:scvd,0,1,FP,0.7584189971288046,48,SCVD/SCVD_converted/Train/Normal/n013_converted.avi,scratch/error_clips/E0059.avi
+E0060,rwf2000:3de68e4b72567d91,lodo:rwf2000,0,0,TN,0.053071461617946625,156,val/NonFight/nuf-d5GugL0_1.avi,scratch/error_clips/E0060.avi
+E0061,hockey:83927e911986d176,lodo:hockey,1,1,TP,0.586937258640925,354,data/fi380_xvid.avi,scratch/error_clips/E0061.avi
+E0062,rwf2000:9d0084f85d77dd06,lodo:rwf2000,1,0,FN,0.09463309620817502,37,val/Fight/nuf-d5GugL0_7.avi,scratch/error_clips/E0062.avi
+E0063,scvd:985acbc88695a899,lodo:scvd,0,1,FP,0.9660976330439249,48,SCVD/SCVD_converted/Train/Normal/n019_converted.avi,scratch/error_clips/E0063.avi
+E0064,rwf2000:b6ab6e23ed1aebc6,lodo:rwf2000,1,0,FN,0.059919471542040505,37,val/Fight/nuf-d5GugL0_4.avi,scratch/error_clips/E0064.avi
+E0065,scvd:4874ccc4d6bc2dee,lodo:scvd,1,0,FN,0.12111529459555943,84,SCVD/SCVD_converted/Train/Weaponized/w100_converted.avi,scratch/error_clips/E0065.avi
+E0066,scvd:7468c24f7d44414c,lodo:scvd,0,0,TN,0.4893240953485171,150,SCVD/SCVD_converted/Train/Normal/n189_converted.avi,scratch/error_clips/E0066.avi
+E0067,rwf2000:55d240eb4c235f57,rwf,1,0,FN,0.16926398128271103,24,val/Fight/48J5lk4QcpE_0.avi,scratch/error_clips/E0067.avi
+E0068,hockey:494a0589484cda63,lodo:hockey,0,1,FP,0.594723105430603,43,data/no202_xvid.avi,scratch/error_clips/E0068.avi
+E0069,rlvs:a08f3658f38dfbaa,lodo:rlvs,1,0,FN,0.4107471300909917,22,Real Life Violence Dataset/Violence/V_972.mp4,scratch/error_clips/E0069.mp4
+E0070,rlvs:5dfa4f2c7368752f,lodo:rlvs,1,0,FN,0.08414079435169697,22,Real Life Violence Dataset/Violence/V_444.mp4,scratch/error_clips/E0070.mp4
+E0071,rlvs:d93624dd2343299f,lodo:rlvs,1,1,TP,0.8978610634803772,974,Real Life Violence Dataset/Violence/V_460.mp4,scratch/error_clips/E0071.mp4
+E0072,rwf2000:0994829230b26ab7,rwf,1,0,FN,0.023256408671538036,24,val/Fight/6Rl7q_kXYbg_3.avi,scratch/error_clips/E0072.avi
+E0073,rwf2000:0c3cc1190ecc5703,lodo:rwf2000,1,0,FN,0.3889530648787816,37,val/Fight/XM0NI7ZmwWM_0.avi,scratch/error_clips/E0073.avi
+E0074,rwf2000:2eb94e7999c5a239,rwf,1,0,FN,0.2412630245089531,24,val/Fight/I-QiUMPTWNE_8.avi,scratch/error_clips/E0074.avi
+E0075,hockey:070e78ec2b835026,lodo:hockey,0,0,TN,0.07293818149385818,457,data/no35_xvid.avi,scratch/error_clips/E0075.avi
+E0076,rlvs:0623f7dc6bbbb4db,lodo:rlvs,1,0,FN,0.16136883199214935,22,Real Life Violence Dataset/Violence/V_779.mp4,scratch/error_clips/E0076.mp4
+E0077,rwf2000:382f484f6162ad95,rwf,0,0,TN,0.13202367971340814,163,val/NonFight/NWIc3Yat_0.avi,scratch/error_clips/E0077.avi
+E0078,hockey:137d4aad7f9fc1d7,lodo:hockey,1,1,TP,0.9218716224034628,354,data/fi441_xvid.avi,scratch/error_clips/E0078.avi
+E0079,rwf2000:dff6f801f2e8a8ca,lodo:rwf2000,1,0,FN,0.34091997519135475,37,val/Fight/y_vX9FtjLaQ_4.avi,scratch/error_clips/E0079.avi
+E0080,rwf2000:c023c666e6984c11,rwf,1,1,TP,0.9496868252754211,176,val/Fight/EFv961C5RgY_1.avi,scratch/error_clips/E0080.avi
+E0081,hockey:a11b47a1ffb91d2d,lodo:hockey,1,0,FN,0.47368877784659463,146,data/fi107_xvid.avi,scratch/error_clips/E0081.avi
+E0082,hockey:6370322cd10fed93,lodo:hockey,0,0,TN,0.09722661838168278,457,data/no18_xvid.avi,scratch/error_clips/E0082.avi
+E0083,scvd:af169fa2c65e9997,lodo:scvd,1,1,TP,0.582391190653046,122,SCVD/SCVD_converted/Test/Weaponized/t_w012_converted.avi,scratch/error_clips/E0083.avi
+E0084,hockey:50cc8373fdee3658,lodo:hockey,0,0,TN,0.09334719237328197,457,data/no134_xvid.avi,scratch/error_clips/E0084.avi
+E0085,hockey:c30fbf23af525c23,lodo:hockey,1,0,FN,0.3420866255958875,146,data/fi129_xvid.avi,scratch/error_clips/E0085.avi
+E0086,rwf2000:c2c272a622505c0f,lodo:rwf2000,0,0,TN,0.13951565977185965,156,val/NonFight/LoQZojhn_0.avi,scratch/error_clips/E0086.avi
+E0087,rwf2000:eaabaeaac329b369,lodo:rwf2000,0,1,FP,0.9759592413902283,41,val/NonFight/6doZoiaG9PM_0.avi,scratch/error_clips/E0087.avi
+E0088,rwf2000:e2ce487980ce64a0,rwf,0,1,FP,0.3910115957260132,37,val/NonFight/e8jli13nLaM_0.avi,scratch/error_clips/E0088.avi
+E0089,hockey:b9fe0e97173eb2c8,lodo:hockey,0,0,TN,0.4373936057090759,457,data/no449_xvid.avi,scratch/error_clips/E0089.avi
+E0090,rlvs:2afe7b9fb932279b,lodo:rlvs,1,0,FN,0.4144213820497195,22,Real Life Violence Dataset/Violence/V_979.mp4,scratch/error_clips/E0090.mp4
+E0091,scvd:ff849199f56d098b,lodo:scvd,0,1,FP,0.6506783068180084,48,SCVD/SCVD_converted/Train/Normal/n018_converted.avi,scratch/error_clips/E0091.avi
+E0092,hockey:2a0561346ec2a630,lodo:hockey,0,0,TN,0.25010233229841106,457,data/no287_xvid.avi,scratch/error_clips/E0092.avi
+E0093,rwf2000:1978d37b705e5d96,lodo:rwf2000,1,1,TP,0.7518231471379598,158,val/Fight/1Kbw1bUw_1.avi,scratch/error_clips/E0093.avi
+E0094,rlvs:0d4c870ccdf82b18,lodo:rlvs,1,0,FN,0.3292897989352544,22,Real Life Violence Dataset/Violence/V_589.mp4,scratch/error_clips/E0094.mp4
+E0095,scvd:fbc890c2eb33be6c,lodo:scvd,1,0,FN,0.22104889961580435,84,SCVD/SCVD_converted/Train/Violence/v034_converted.avi,scratch/error_clips/E0095.avi
+E0096,rwf2000:4397349bf92b3ff9,rwf,1,1,TP,0.9731667439142863,176,val/Fight/RTHTRS_705.avi,scratch/error_clips/E0096.avi
+E0097,hockey:ea612e3134a31466,lodo:hockey,0,1,FP,0.5997770130634308,43,data/no455_xvid.avi,scratch/error_clips/E0097.avi
+E0098,rwf2000:90acd504d7cd9cde,lodo:rwf2000,1,1,TP,0.961850901444753,158,val/Fight/g6jdqkcdgqk_2.avi,scratch/error_clips/E0098.avi
+E0099,rwf2000:a8cab1de94eb1595,rwf,0,1,FP,0.573579877614975,37,val/NonFight/EFv961C5RgY_0.avi,scratch/error_clips/E0099.avi
+E0100,hockey:3023e7e4b73531d3,lodo:hockey,0,0,TN,0.01861046062549576,457,data/no131_xvid.avi,scratch/error_clips/E0100.avi
+E0101,hockey:0d3bd603088a005e,lodo:hockey,0,1,FP,0.6047774851322174,43,data/no261_xvid.avi,scratch/error_clips/E0101.avi
+E0102,scvd:01b737d896a34e2b,lodo:scvd,0,0,TN,0.0007421834986113632,150,SCVD/SCVD_converted/Test/Normal/t_n032_converted.avi,scratch/error_clips/E0102.avi
+E0103,rwf2000:df1805be5a436c12,lodo:rwf2000,0,0,TN,0.0072327293892158195,156,val/NonFight/2qFnVnnZ_0.avi,scratch/error_clips/E0103.avi
+E0104,rlvs:32b75997acd729ab,lodo:rlvs,1,1,TP,0.9985230167706808,974,Real Life Violence Dataset/Violence/V_198.mp4,scratch/error_clips/E0104.mp4
+E0105,scvd:4e833fc00e88362a,lodo:scvd,1,0,FN,0.5384586950143179,84,SCVD/SCVD_converted/Train/Weaponized/w003_converted.avi,scratch/error_clips/E0105.avi
+E0106,rwf2000:5e54ccb93394dcdd,lodo:rwf2000,0,0,TN,0.15230725209403317,156,val/NonFight/I-QiUMPTWNE_1.avi,scratch/error_clips/E0106.avi
+E0107,rwf2000:d9b9024f63aef7a6,lodo:rwf2000,0,0,TN,0.003280666501571735,156,val/NonFight/1W8hsVvyKt4_2.avi,scratch/error_clips/E0107.avi
+E0108,scvd:d54b282f9e1cf333,lodo:scvd,1,0,FN,0.12111529459555943,84,SCVD/SCVD_converted/Train/Weaponized/w071_converted.avi,scratch/error_clips/E0108.avi
+E0109,hockey:43f51bc77e61ce8a,lodo:hockey,1,0,FN,0.3046717553709944,146,data/fi407_xvid.avi,scratch/error_clips/E0109.avi
+E0110,rlvs:55d4cd12764efdc9,lodo:rlvs,0,0,TN,0.020682180707808584,701,Real Life Violence Dataset/NonViolence/NV_885.avi,scratch/error_clips/E0110.avi
+E0111,rwf2000:d0bdddac2f7a45c2,rwf,1,1,TP,0.9670554200808207,176,val/Fight/TYRFDVD_1105.avi,scratch/error_clips/E0111.avi
+E0112,scvd:0effdadedd893721,lodo:scvd,0,1,FP,0.7358633677164713,48,SCVD/SCVD_converted/Train/Normal/n107_converted.avi,scratch/error_clips/E0112.avi
+E0113,rlvs:8163ceeaa737f9cf,lodo:rlvs,1,0,FN,0.3951563263932864,22,Real Life Violence Dataset/Violence/V_63.mp4,scratch/error_clips/E0113.mp4
+E0114,hockey:64d177c9e28dc19e,lodo:hockey,1,1,TP,0.9319626490275065,354,data/fi303_xvid.avi,scratch/error_clips/E0114.avi
+E0115,rlvs:47ff0ab69caef091,lodo:rlvs,1,1,TP,0.9654128154118856,974,Real Life Violence Dataset/Violence/V_673.mp4,scratch/error_clips/E0115.mp4
+E0116,rwf2000:b24b521cefd09f88,rwf,1,1,TP,0.9722939928372701,176,val/Fight/y_vX9FtjLaQ_5.avi,scratch/error_clips/E0116.avi
+E0117,rwf2000:95f8613738ca3077,lodo:rwf2000,0,1,FP,0.7135824908812841,41,val/NonFight/vKUjLaXO_0.avi,scratch/error_clips/E0117.avi
+E0118,hockey:57b55f551f2ca613,lodo:hockey,0,1,FP,0.8979106942812601,43,data/no292_xvid.avi,scratch/error_clips/E0118.avi
+E0119,scvd:4c5f3e5a386f0e77,lodo:scvd,1,1,TP,0.8433013161023458,122,SCVD/SCVD_converted/Train/Violence/v098_converted.avi,scratch/error_clips/E0119.avi
+E0120,scvd:5606feff6d5f7155,lodo:scvd,0,0,TN,0.12111529459555943,150,SCVD/SCVD_converted/Train/Normal/n042_converted.avi,scratch/error_clips/E0120.avi
+E0121,scvd:ae03b178afe8dd2e,lodo:scvd,1,0,FN,0.11982388546069463,84,SCVD/SCVD_converted/Train/Violence/v067_converted.avi,scratch/error_clips/E0121.avi
+E0122,scvd:bbe071dcdb86bda9,lodo:scvd,0,1,FP,0.6531349321206411,48,SCVD/SCVD_converted/Train/Normal/n065_converted.avi,scratch/error_clips/E0122.avi
+E0123,rwf2000:adc2d6c3a8a28562,rwf,0,0,TN,0.13202367971340814,163,val/NonFight/vXGRa5D6_0.avi,scratch/error_clips/E0123.avi
+E0124,hockey:06e91faa9d8fb6df,lodo:hockey,0,1,FP,0.6619542390108109,43,data/no488_xvid.avi,scratch/error_clips/E0124.avi
+E0125,rlvs:b99d044205ded7c1,lodo:rlvs,0,1,FP,0.9853753646214803,299,Real Life Violence Dataset/NonViolence/NV_189.mp4,scratch/error_clips/E0125.mp4
+E0126,scvd:a2cf1c4a865de030,lodo:scvd,1,0,FN,0.5099805618325869,84,SCVD/SCVD_converted/Train/Violence/v022_converted.avi,scratch/error_clips/E0126.avi
+E0127,rwf2000:37a496bda06a7006,rwf,0,1,FP,0.48321454723676044,37,val/NonFight/1MVS2QPWbHc_1.avi,scratch/error_clips/E0127.avi
+E0128,scvd:76868015aefeebc4,lodo:scvd,0,0,TN,0.009424580105890831,150,SCVD/SCVD_converted/Train/Normal/n090_converted.avi,scratch/error_clips/E0128.avi
+E0129,hockey:03c4e5aa9cab7952,lodo:hockey,0,1,FP,0.7157491743564606,43,data/no368_xvid.avi,scratch/error_clips/E0129.avi
+E0130,rwf2000:32e2567e9c1d67d4,rwf,0,1,FP,0.7899680534998575,37,val/NonFight/mwuiYEBdkJs_1.avi,scratch/error_clips/E0130.avi
+E0131,rlvs:52d7b5c34e424cb2,lodo:rlvs,0,0,TN,0.04569454398006201,701,Real Life Violence Dataset/NonViolence/NV_588.mp4,scratch/error_clips/E0131.mp4
+E0132,scvd:45543ae7a8653077,lodo:scvd,0,1,FP,0.9165293176968893,48,SCVD/SCVD_converted/Train/Normal/n128_converted.avi,scratch/error_clips/E0132.avi
+E0133,hockey:e0479ebe610560d5,lodo:hockey,0,1,FP,0.7530986865361532,43,data/no418_xvid.avi,scratch/error_clips/E0133.avi
+E0134,rlvs:6a316e9214faee15,lodo:rlvs,1,1,TP,0.9935637712478638,974,Real Life Violence Dataset/Violence/V_549.mp4,scratch/error_clips/E0134.mp4
+E0135,hockey:19c278a3f45853dc,lodo:hockey,0,1,FP,0.7792319258054098,43,data/no285_xvid.avi,scratch/error_clips/E0135.avi
+E0136,rlvs:0a35d9c5e34979fc,lodo:rlvs,1,1,TP,0.9968831737836202,974,Real Life Violence Dataset/Violence/V_787.mp4,scratch/error_clips/E0136.mp4
+E0137,rlvs:21e36c2cb3ee97ca,lodo:rlvs,1,1,TP,0.964998702208201,974,Real Life Violence Dataset/Violence/V_960.mp4,scratch/error_clips/E0137.mp4
+E0138,rwf2000:bbb86f7f2e923342,lodo:rwf2000,1,0,FN,0.42585702737172443,37,val/Fight/I-QiUMPTWNE_3.avi,scratch/error_clips/E0138.avi
+E0139,rwf2000:164e27c6ed892f90,lodo:rwf2000,0,1,FP,0.5877443055311838,41,val/NonFight/tSk5CEXB_0.avi,scratch/error_clips/E0139.avi
+E0140,rwf2000:6c8cd2a009aa463d,rwf,0,0,TN,0.00434002839998963,163,val/NonFight/BySljls4_0.avi,scratch/error_clips/E0140.avi
+E0141,rlvs:3fa6379202183807,lodo:rlvs,0,0,TN,0.000972214222808058,701,Real Life Violence Dataset/NonViolence/NV_999.mp4,scratch/error_clips/E0141.mp4
+E0142,scvd:075557bc1f2d77e5,lodo:scvd,1,0,FN,0.009546045330353081,84,SCVD/SCVD_converted/Train/Weaponized/w007_converted.avi,scratch/error_clips/E0142.avi
+E0143,scvd:ed96d3ac4c886554,lodo:scvd,0,0,TN,0.19077577690283457,150,SCVD/SCVD_converted/Train/Normal/n173_converted.avi,scratch/error_clips/E0143.avi
+E0144,scvd:04621db2a304cb27,lodo:scvd,0,1,FP,0.6824901799360911,48,SCVD/SCVD_converted/Train/Normal/n028_converted.avi,scratch/error_clips/E0144.avi
+E0145,rwf2000:6cb692018a0af0e4,lodo:rwf2000,0,1,FP,0.574049323797226,41,val/NonFight/NQpYodM6_0.avi,scratch/error_clips/E0145.avi
+E0146,rwf2000:fc73df56aecfacb7,rwf,0,1,FP,0.80119921763738,37,val/NonFight/wMcODEtzJIA_0.avi,scratch/error_clips/E0146.avi
+E0147,hockey:6d85dfea1f7b7dc3,lodo:hockey,1,0,FN,0.06680769390853432,146,data/fi95_xvid.avi,scratch/error_clips/E0147.avi
+E0148,hockey:115c7523c6181f9c,lodo:hockey,1,0,FN,0.3794539245427586,146,data/fi120_xvid.avi,scratch/error_clips/E0148.avi
+E0149,rwf2000:2eb94e7999c5a239,lodo:rwf2000,1,0,FN,0.382927472392718,37,val/Fight/I-QiUMPTWNE_8.avi,scratch/error_clips/E0149.avi
+E0150,rwf2000:18a0b9f07123fbd2,lodo:rwf2000,1,0,FN,0.24340602507193884,37,val/Fight/TYRFDVD_1113.avi,scratch/error_clips/E0150.avi
+E0151,rwf2000:60cc479ba06abfc1,rwf,1,1,TP,0.556326779226462,176,val/Fight/trtrhrt_1039.avi,scratch/error_clips/E0151.avi
+E0152,rwf2000:09cbf293c7702b37,rwf,1,1,TP,0.9708879590034485,176,val/Fight/Wq0BuA8GM84_0.avi,scratch/error_clips/E0152.avi
+E0153,scvd:ed2b5568f69f13fb,lodo:scvd,0,0,TN,0.023126575474937756,150,SCVD/SCVD_converted/Train/Normal/n124_converted.avi,scratch/error_clips/E0153.avi
+E0154,scvd:7dce7e11b60c08a6,lodo:scvd,1,1,TP,0.9190354545911154,122,SCVD/SCVD_converted/Train/Weaponized/w033_converted.avi,scratch/error_clips/E0154.avi
+E0155,scvd:5188d4dfe82febe2,lodo:scvd,1,1,TP,0.9941047231356303,122,SCVD/SCVD_converted/Train/Violence/v083_converted.avi,scratch/error_clips/E0155.avi
+E0156,scvd:5bc0b85fc645050f,lodo:scvd,0,1,FP,0.8265721996625265,48,SCVD/SCVD_converted/Test/Normal/t_n007_converted.avi,scratch/error_clips/E0156.avi
+E0157,hockey:1075e4edb777c9f9,lodo:hockey,1,1,TP,0.9860418637593588,354,data/fi7_xvid.avi,scratch/error_clips/E0157.avi
+E0158,rwf2000:9516afcb7d5e47d2,rwf,1,0,FN,0.33150671049952507,24,val/Fight/6Rl7q_kXYbg_1.avi,scratch/error_clips/E0158.avi
+E0159,rwf2000:2c6ea9f688210676,rwf,0,1,FP,0.5564905007680258,37,val/NonFight/SJRnWfHAx_E_2.avi,scratch/error_clips/E0159.avi
+E0160,rwf2000:d4a5fd0a26005d59,lodo:rwf2000,0,1,FP,0.8728413383165995,41,val/NonFight/Ry5c1PbcIa0_0.avi,scratch/error_clips/E0160.avi
+E0161,scvd:9f7c5b6799a2b0a3,lodo:scvd,1,1,TP,0.853543241818746,122,SCVD/SCVD_converted/Train/Violence/v007_converted.avi,scratch/error_clips/E0161.avi
+E0162,rlvs:1709585f65433a06,lodo:rlvs,0,0,TN,0.007723102190842231,701,Real Life Violence Dataset/NonViolence/NV_315.mp4,scratch/error_clips/E0162.mp4
+E0163,hockey:fd4ee65fbbffaa1b,lodo:hockey,0,0,TN,0.05854422909518083,457,data/no362_xvid.avi,scratch/error_clips/E0163.avi
+E0164,rlvs:2ee7ba8fef6c8c10,lodo:rlvs,0,0,TN,0.014152850354245553,701,Real Life Violence Dataset/NonViolence/NV_906.avi,scratch/error_clips/E0164.avi
+E0165,hockey:3345460f8b7e7f11,lodo:hockey,1,1,TP,0.5897393077611923,354,data/fi72_xvid.avi,scratch/error_clips/E0165.avi
+E0166,rlvs:6ad74492c097069d,lodo:rlvs,1,0,FN,0.350919325525562,22,Real Life Violence Dataset/Violence/V_8.mp4,scratch/error_clips/E0166.mp4
+E0167,hockey:3c3fd416b0d0121c,lodo:hockey,0,0,TN,0.01493025523571608,457,data/no3_xvid.avi,scratch/error_clips/E0167.avi
+E0168,scvd:313b59c72826c6f6,lodo:scvd,0,0,TN,0.00473212543874979,150,SCVD/SCVD_converted/Train/Normal/n190_converted.avi,scratch/error_clips/E0168.avi
+E0169,rwf2000:03a985b5faf94000,rwf,0,0,TN,0.00917818498176833,163,val/NonFight/tivF4CAg_0.avi,scratch/error_clips/E0169.avi
+E0170,rwf2000:5ed705135693808b,lodo:rwf2000,1,0,FN,0.4100819130738576,37,val/Fight/RTHTRS_717.avi,scratch/error_clips/E0170.avi
+E0171,hockey:c29a3363d07c8b79,lodo:hockey,0,0,TN,0.005703302769688889,457,data/no310_xvid.avi,scratch/error_clips/E0171.avi
+E0172,hockey:0c8178f6356fa6ed,lodo:hockey,1,1,TP,0.8126177589098612,354,data/fi381_xvid.avi,scratch/error_clips/E0172.avi
+E0173,rwf2000:fbfb665329b94d1f,lodo:rwf2000,1,1,TP,0.7648050586382548,158,val/Fight/trtrhrt_1048.avi,scratch/error_clips/E0173.avi
+E0174,rwf2000:396806c9ca98a73d,lodo:rwf2000,0,0,TN,0.09041879884898663,156,val/NonFight/LruY67tu_0.avi,scratch/error_clips/E0174.avi
+E0175,rwf2000:acb2c4afa0805b58,lodo:rwf2000,1,0,FN,0.27155187671693665,37,val/Fight/I-QiUMPTWNE_4.avi,scratch/error_clips/E0175.avi
+E0176,rwf2000:f252a021c920507f,lodo:rwf2000,0,0,TN,0.09441291750408709,156,val/NonFight/y2pGPMqikJg_1.avi,scratch/error_clips/E0176.avi
+E0177,scvd:6278dc71496346e8,lodo:scvd,1,1,TP,0.875060240427653,122,SCVD/SCVD_converted/Train/Violence/v032_converted.avi,scratch/error_clips/E0177.avi
+E0178,hockey:e229e69e2d458f8c,lodo:hockey,1,0,FN,0.19809919696611664,146,data/fi235_xvid.avi,scratch/error_clips/E0178.avi
+E0179,scvd:7c0cfd1cfde053fb,lodo:scvd,0,0,TN,0.40156979362169903,150,SCVD/SCVD_converted/Train/Normal/n175_converted.avi,scratch/error_clips/E0179.avi
+E0180,rwf2000:07d0462e6debb6e0,rwf,1,0,FN,0.3631669779618581,24,val/Fight/nuf-d5GugL0_0.avi,scratch/error_clips/E0180.avi
+E0181,rlvs:e05db8ba485b8d44,lodo:rlvs,1,0,FN,0.2801808640360832,22,Real Life Violence Dataset/Violence/V_69.mp4,scratch/error_clips/E0181.mp4
+E0182,hockey:42d43e9b10f134dc,lodo:hockey,1,0,FN,0.11603614687919617,146,data/fi321_xvid.avi,scratch/error_clips/E0182.avi
+E0183,rlvs:a3a36e837c9fa4c2,lodo:rlvs,1,1,TP,0.9970526099205017,974,Real Life Violence Dataset/Violence/V_550.mp4,scratch/error_clips/E0183.mp4
+E0184,hockey:f0ed04a416bfee1c,lodo:hockey,1,0,FN,0.3215439789928496,146,data/fi163_xvid.avi,scratch/error_clips/E0184.avi
+E0185,scvd:9849ed1565e7c20d,lodo:scvd,0,0,TN,0.27802180002133053,150,SCVD/SCVD_converted/Train/Normal/n136_converted.avi,scratch/error_clips/E0185.avi
+E0186,rwf2000:85d0809851eef541,rwf,1,0,FN,0.2617330153783162,24,val/Fight/FXC43fACfPc_1.avi,scratch/error_clips/E0186.avi
+E0187,rlvs:cce3a0b04b6cf3cd,lodo:rlvs,0,1,FP,0.4318534930547078,299,Real Life Violence Dataset/NonViolence/NV_349.mp4,scratch/error_clips/E0187.mp4
+E0188,rwf2000:33db83b7e4aa0345,rwf,0,1,FP,0.6399656534194946,37,val/NonFight/NW4ndzCa_0.avi,scratch/error_clips/E0188.avi
+E0189,scvd:8b68923703c5fff0,lodo:scvd,0,1,FP,0.8066226442654928,48,SCVD/SCVD_converted/Train/Normal/n101_converted.avi,scratch/error_clips/E0189.avi
+E0190,hockey:19c96ba25eb99d69,lodo:hockey,1,1,TP,0.7605088849862417,354,data/fi157_xvid.avi,scratch/error_clips/E0190.avi
+E0191,hockey:aa714f5e9d9c1aa1,lodo:hockey,0,1,FP,0.9697229067484537,43,data/no139_xvid.avi,scratch/error_clips/E0191.avi
+E0192,rwf2000:82664ef35efa2e1e,rwf,1,0,FN,0.3708279530207316,24,val/Fight/RTHTRS_718.avi,scratch/error_clips/E0192.avi
+E0193,rwf2000:10874bb43de65d90,lodo:rwf2000,0,0,TN,0.006087478269667675,156,val/NonFight/FpDZIe2z_0.avi,scratch/error_clips/E0193.avi
+E0194,rlvs:4042d6d4dcd5f26c,lodo:rlvs,0,1,FP,0.47164109349250793,299,Real Life Violence Dataset/NonViolence/NV_171.mp4,scratch/error_clips/E0194.mp4
+E0195,scvd:ded383266d03ded6,lodo:scvd,1,0,FN,0.004202118337464829,84,SCVD/SCVD_converted/Train/Weaponized/w062_converted.avi,scratch/error_clips/E0195.avi
+E0196,scvd:d169f704593295e4,lodo:scvd,1,1,TP,0.9937878648440043,122,SCVD/SCVD_converted/Train/Weaponized/w022_converted.avi,scratch/error_clips/E0196.avi
+E0197,hockey:97151569e5cde96a,lodo:hockey,1,0,FN,0.46903274456659955,146,data/fi133_xvid.avi,scratch/error_clips/E0197.avi
+E0198,rwf2000:846b1afc2e168f2e,rwf,0,0,TN,0.14866140352872512,163,val/NonFight/VTOPSZvF_0.avi,scratch/error_clips/E0198.avi
+E0199,scvd:f1cc7ebf0ced6af6,lodo:scvd,1,1,TP,0.999470035235087,122,SCVD/SCVD_converted/Train/Weaponized/w011_converted.avi,scratch/error_clips/E0199.avi
+E0200,scvd:84910db4bc53ac6f,lodo:scvd,1,0,FN,0.4730079844594002,84,SCVD/SCVD_converted/Test/Weaponized/t_w020_converted.avi,scratch/error_clips/E0200.avi

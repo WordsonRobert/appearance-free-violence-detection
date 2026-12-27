@@ -1,0 +1,150 @@
+{
+ "rows": [
+  {
+   "model": "mnv2_bilstm",
+   "device": "L4",
+   "hours": 39.8,
+   "cu": 108.8,
+   "rate": "measured",
+   "basis": [
+    "px-mnv2_bilstm-rwf-pilotL4-cb24d625edc2",
+    "px-mnv2_bilstm-rwf-pilotL4e3-7359125c76a6"
+   ]
+  },
+  {
+   "model": "videomae_b",
+   "device": "L4",
+   "hours": 15.9,
+   "cu": 43.3,
+   "rate": "measured",
+   "basis": [
+    "px-videomae_b-rwf-pilotL4-84c02c12e00f",
+    "px-videomae_b-rwf-pilotL4e3-9ce45de84fb6"
+   ]
+  },
+  {
+   "model": "x3d_s",
+   "device": "laptop",
+   "hours": 18.8,
+   "cu": 0.0,
+   "rate": "measured",
+   "basis": [
+    "px-x3d_s-rwf-pilotLap-99f6e2615423",
+    "px-x3d_s-rwf-pilotLape3-d1a216924c66"
+   ]
+  },
+  {
+   "model": "stgcnpp",
+   "device": "laptop",
+   "hours": 17.7,
+   "cu": 0.0,
+   "rate": "measured",
+   "basis": [
+    "sk-stgcnpp-rwf-pilotLap-4f8288893539",
+    "sk-stgcnpp-rwf-pilotLape3-fff401083e4f"
+   ]
+  },
+  {
+   "model": "pg-L1",
+   "device": "laptop",
+   "hours": 0.8,
+   "cu": 0.0,
+   "rate": "measured (5 tuning packs)",
+   "remaining_tuning_protocols": 10
+  },
+  {
+   "model": "pg-L2",
+   "device": "laptop",
+   "hours": 1.0,
+   "cu": 0.0,
+   "rate": "measured (5 tuning packs)",
+   "remaining_tuning_protocols": 10
+  },
+  {
+   "model": "pg-L3",
+   "device": "laptop",
+   "hours": 1.1,
+   "cu": 0.0,
+   "rate": "measured (5 tuning packs)",
+   "remaining_tuning_protocols": 10
+  },
+  {
+   "model": "pg-L4",
+   "device": "laptop",
+   "hours": 0.9,
+   "cu": 0.0,
+   "rate": "measured (5 tuning packs)",
+   "remaining_tuning_protocols": 10
+  },
+  {
+   "model": "pg-L5",
+   "device": "laptop",
+   "hours": 0.9,
+   "cu": 0.0,
+   "rate": "measured (5 tuning packs)",
+   "remaining_tuning_protocols": 10
+  },
+  {
+   "model": "pg-L7",
+   "device": "laptop",
+   "hours": 0.9,
+   "cu": 0.0,
+   "rate": "measured (5 tuning packs)",
+   "remaining_tuning_protocols": 10
+  },
+  {
+   "model": "pg-L8",
+   "device": "laptop",
+   "hours": 1.0,
+   "cu": 0.0,
+   "rate": "measured (5 tuning packs)",
+   "remaining_tuning_protocols": 10
+  },
+  {
+   "model": "cign2d",
+   "device": "laptop",
+   "hours": 1.3,
+   "cu": 0.0,
+   "rate": "measured (5 tuning packs)",
+   "remaining_tuning_protocols": 10
+  },
+  {
+   "model": "deepsets",
+   "device": "laptop",
+   "hours": 0.2,
+   "cu": 0.0,
+   "rate": "measured (5 tuning packs)",
+   "remaining_tuning_protocols": 10
+  },
+  {
+   "model": "cign3d",
+   "device": "laptop",
+   "hours": 2.1,
+   "cu": 0.0,
+   "rate": "measured (6 tuning packs)",
+   "remaining_tuning_protocols": 10
+  },
+  {
+   "model": "l0-fixed",
+   "device": "laptop",
+   "hours": 1.8,
+   "cu": 0.0,
+   "rate": "measured (33 runs)",
+   "remaining_tuning_protocols": 10
+  }
+ ],
+ "gnn_families_without_rate": [],
+ "gnn_final_new_runs": 0,
+ "totals": {
+  "colab_cu_planned": 152.1,
+  "colab_cu_spent": 41.27,
+  "colab_cu_total": 193.4,
+  "cap_cu": 160.0,
+  "cu_left_for_vlm_posec3d": -33.4,
+  "laptop_gpu_h_planned": 48.5,
+  "cap_laptop_h": 120.0,
+  "since": "2026-12-15T01:30",
+  "laptop_h_left": 71.5
+ },
+ "stgcnpp_concurrency": 1.0
+}
