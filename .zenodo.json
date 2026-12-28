@@ -20,9 +20,10 @@
  "related_identifiers": [
   {
    "relation": "isSupplementedBy",
-   "identifier": "https://doi.org/10.5281/zenodo.25705660",
+   "identifier": "https://doi.org/10.5281/zenodo.25715950",
    "scheme": "url"
   }
  ],
+ "version": "v1.0.1",
  "notes": "Code license MIT; data/results CC-BY-4.0."
 }

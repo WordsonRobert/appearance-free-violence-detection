@@ -551,3 +551,12 @@ code-snapshot tarball in the deposit is rebuilt and replaced before the user pub
 - Public-facing documents: stale status wording replaced (DATA_PROVENANCE regenerated from configs/datasets.yaml with
   the Kaggle sources incl. Hockey per D-020 and RWF-2000 per D-056; DATASHEET distribution; env/README; REFORMS;
   ARTIFACT_VERIFICATION). PUBLIC_RELEASE_CHECKLIST.md and SESSION_README.md are internal and excluded from the public tree.
+Addendum (2026-12-28): Zenodo new version v1.0.1 staged in release/public_staging/zenodo/ (Drive:
+release/public_staging/zenodo_v1.0.1/). Code snapshot = `git archive v1.0.1` of the public repo (commit 45f24918ee2c),
+md5 853e747d3401c3dfddd199dfeefb3d3f, verified file-by-file against the tag; bundles and release_manifest.json are
+unchanged from v1.0.0 (same md5); .zenodo.json carries version v1.0.1. The concept DOI 10.5281/zenodo.25705659 is shared.
+Addendum (2026-12-28): Zenodo v1.0.1 published by the user: DOI 10.5281/zenodo.25715950 (concept DOI
+10.5281/zenodo.25705659; v1.0.0 = 10.5281/zenodo.25705660). All 5 published files match the staged files (Zenodo API md5;
+docs/ARTIFACT_VERIFICATION.md). The exact published set is kept in release/zenodo_published/v1.0.1/ (Drive backup).
+scripts/release_ids.py now points to record 25715950; README/CITATION.cff cite it plus the concept DOI. The reviewer
+notebook still clones tag v1.0.1 (identical code and results; only these citation lines differ on main).

@@ -24,13 +24,13 @@ def public_release():
     import hashlib
     import urllib.request
     sys.path.insert(0, str(ROOT / "scripts"))
-    from release_ids import DOI, PUBLIC_URL, ZENODO_RECORD
+    from release_ids import DOI, PUBLIC_URL, RELEASE_TAG, ZENODO_RECORD
     pub = ROOT / "results/audit/reviewer_public_colab_t4.log"
     if not pub.exists():
         return []
     L = ["", f"## Public release: Zenodo record {ZENODO_RECORD} (DOI {DOI}) and {PUBLIC_URL}", ""]
     rec = json.load(urllib.request.urlopen(f"https://zenodo.org/api/records/{ZENODO_RECORD}"))
-    staged = ROOT / "release/public_staging/zenodo"
+    staged = ROOT / f"release/zenodo_published/{RELEASE_TAG}"
     for f in sorted(rec["files"], key=lambda f: f["key"]):
         md5 = hashlib.md5((staged / f["key"]).read_bytes()).hexdigest() if (staged / f["key"]).exists() else None
         L.append(f"- Zenodo file {f['key']}: {f['checksum']} | staged file md5:{md5} -> "

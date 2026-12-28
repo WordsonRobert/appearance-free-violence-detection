@@ -40,7 +40,7 @@ appearance-free violence detection. Not for identifying or profiling people.
 
 ## Distribution
 Code: https://github.com/WordsonRobert/appearance-free-violence-detection (MIT). Per-clip predictions, labels, manifests, release bundles and a code snapshot: Zenodo, DOI
-10.5281/zenodo.25705660 (CC BY 4.0, `LICENSE-DATA.md`). Raw videos are not included; each dataset is obtained from its source. RWF-2000:
+10.5281/zenodo.25715950 (CC BY 4.0, `LICENSE-DATA.md`). Raw videos are not included; each dataset is obtained from its source. RWF-2000:
 https://www.kaggle.com/datasets/vulamnguyen/rwf2000 (D-056).
 
 ## Maintenance

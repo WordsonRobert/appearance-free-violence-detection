@@ -7,8 +7,15 @@ authors:
     affiliation: "Indian Institute of Science Education and Research (IISER) Kolkata"
 date-released: 2026-12-28
 version: "v1.0.1"
-doi: "10.5281/zenodo.25705660"
-url: "https://doi.org/10.5281/zenodo.25705660"
+doi: "10.5281/zenodo.25715950"
+url: "https://doi.org/10.5281/zenodo.25715950"
 repository-code: "https://github.com/WordsonRobert/appearance-free-violence-detection"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25715950"
+    description: "Zenodo record of release v1.0.1"
+  - type: doi
+    value: "10.5281/zenodo.25705659"
+    description: "Zenodo concept DOI (all versions)"
 license: MIT
-commit: 96884f1c44767d2501f41fb602d046d30524d0b3
+commit: e88438e4ff1334f73ccd662f4157e65b05ba379e

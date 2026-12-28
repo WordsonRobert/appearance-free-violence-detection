@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from vio.integrity.hashing import sha256_file  # noqa: E402
 
 sys.path.insert(0, str(ROOT / "scripts"))
-from release_ids import DOI, DOI_URL, PUBLIC_URL, RELEASE_TAG  # noqa: E402
+from release_ids import CONCEPT_DOI, DOI, DOI_URL, PUBLIC_URL, RELEASE_TAG  # noqa: E402
 
 LODO = ["lodo:rwf2000", "lodo:rlvs", "lodo:hockey", "lodo:scvd"]
 TARGET = {"lodo:rwf2000": "RWF-2000 test (LODO target)", "lodo:rlvs": "RLVS", "lodo:hockey": "Hockey Fight",
@@ -124,8 +124,8 @@ P2 (mean LODO AUROC, seed-averaged scores) by model:
 ## Release and data
 
 - Code: {PUBLIC_URL} (release `{RELEASE_TAG}`; code licence MIT, `LICENSE`).
-- Reproduction bundles, release manifest and code snapshot: Zenodo, DOI [{DOI}]({DOI_URL}) (results and derived data
-  licence CC BY 4.0, `LICENSE-DATA.md`).
+- Reproduction bundles, release manifest and code snapshot of `{RELEASE_TAG}`: Zenodo, DOI [{DOI}]({DOI_URL}); all
+  versions: [{CONCEPT_DOI}](https://doi.org/{CONCEPT_DOI}) (results and derived data licence CC BY 4.0, `LICENSE-DATA.md`).
 
 ## Reproduce
 
@@ -306,6 +306,13 @@ version: "{RELEASE_TAG}"
 doi: "{DOI}"
 url: "{DOI_URL}"
 repository-code: "{PUBLIC_URL}"
+identifiers:
+  - type: doi
+    value: "{DOI}"
+    description: "Zenodo record of release {RELEASE_TAG}"
+  - type: doi
+    value: "{CONCEPT_DOI}"
+    description: "Zenodo concept DOI (all versions)"
 license: MIT
 commit: {head}
 """

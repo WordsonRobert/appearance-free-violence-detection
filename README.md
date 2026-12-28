@@ -57,8 +57,8 @@ P2 (mean LODO AUROC, seed-averaged scores) by model:
 ## Release and data
 
 - Code: https://github.com/WordsonRobert/appearance-free-violence-detection (release `v1.0.1`; code licence MIT, `LICENSE`).
-- Reproduction bundles, release manifest and code snapshot: Zenodo, DOI [10.5281/zenodo.25705660](https://doi.org/10.5281/zenodo.25705660) (results and derived data
-  licence CC BY 4.0, `LICENSE-DATA.md`).
+- Reproduction bundles, release manifest and code snapshot of `v1.0.1`: Zenodo, DOI [10.5281/zenodo.25715950](https://doi.org/10.5281/zenodo.25715950); all
+  versions: [10.5281/zenodo.25705659](https://doi.org/10.5281/zenodo.25705659) (results and derived data licence CC BY 4.0, `LICENSE-DATA.md`).
 
 ## Reproduce
 
@@ -89,4 +89,4 @@ Videos are not redistributed; obtain them from their sources.
   https://www.kaggle.com/datasets/toluwaniaremu/smartcity-cctv-violence-detection-dataset-scvd
 
 Counts and hashes: `docs/DATA_PROVENANCE.md`, `DATASHEET.md`. Model details and limitations: `MODEL_CARD.md`.
-Citation: `CITATION.cff`. Built from commit 96884f1c4476.
+Citation: `CITATION.cff`. Built from commit e88438e4ff13.

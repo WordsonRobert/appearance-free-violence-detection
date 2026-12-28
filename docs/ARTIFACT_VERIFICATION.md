@@ -26,18 +26,15 @@
 
 ## Docker images (GitHub Actions run 52148711014; GHCR packages, public since 2026-12-28)
 
-- ghcr.io/wordsonrobert/gat-violence-cpu:18322c2331e07c73b485d140a79b2c05612c4c46 sha256:5d8045793db8fc3e3e95c41cf97fd529e5f7be2bc81e0d4c0835db3ffead3825
-- ghcr.io/wordsonrobert/gat-violence-gpu:18322c2331e07c73b485d140a79b2c05612c4c46 sha256:1b387aaa3021b9cff7860e78e8c578a011fb323573af97743b2ad86293f114d3
-- tests inside the CPU image: 165 passed, 6 skipped, 2 warnings
 
-## Public release: Zenodo record 25705660 (DOI 10.5281/zenodo.25705660) and https://github.com/WordsonRobert/appearance-free-violence-detection
+## Public release: Zenodo record 25715950 (DOI 10.5281/zenodo.25715950) and https://github.com/WordsonRobert/appearance-free-violence-detection
 
-- Zenodo file .zenodo.json: md5:217d453d82f4484bbecc2bcb160ee618 | staged file md5:217d453d82f4484bbecc2bcb160ee618 -> MATCH
+- Zenodo file .zenodo.json: md5:0c2a7bb970a12119ab26b07030a0f95f | staged file md5:0c2a7bb970a12119ab26b07030a0f95f -> MATCH
 - Zenodo file gat_retrain_bundle.tar.gz: md5:ba1be01d1905879216f96e0a80574e7d | staged file md5:ba1be01d1905879216f96e0a80574e7d -> MATCH
 - Zenodo file gat_tables_bundle.tar.gz: md5:9d1e02700340cc2df67a5e84b9c3a52e | staged file md5:9d1e02700340cc2df67a5e84b9c3a52e -> MATCH
-- Zenodo file gat_violence_public_repo.tar.gz: md5:ac36a855d9a66ab7097fad494c255435 | staged file md5:ac36a855d9a66ab7097fad494c255435 -> MATCH
+- Zenodo file gat_violence_public_repo.tar.gz: md5:853e747d3401c3dfddd199dfeefb3d3f | staged file md5:853e747d3401c3dfddd199dfeefb3d3f -> MATCH
 - Zenodo file release_manifest.json: md5:81e395fed98f70d830e57eef7fe063b1 | staged file md5:81e395fed98f70d830e57eef7fe063b1 -> MATCH
-- Docker workflow run 52237018241 (push, commit b56366afc398): success; cpu success, gpu success
+- Docker workflow run 52286715154 (push, commit 45f24918ee2c): success; cpu success, gpu success
 - Reviewer notebook from the public repo + Zenodo on Colab T4 (`results/audit/reviewer_public_colab_t4.log`, driver `results/audit/reviewer_driver_public.py`):
   - cell 0: OK, 0 s
   - cell 1: OK, 483 s
