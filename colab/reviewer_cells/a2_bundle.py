@@ -1,7 +1,7 @@
 def fetch(url, name):
     dst = f'/content/{name}'
     if url and not os.path.exists(dst):
-        sh(f'curl -sSL -o {dst} {url}')
+        sh(f'curl -sSL -o {dst} "{url}"')
     assert os.path.exists(dst), f'{name} missing: set its URL or upload it to /content'
     return dst
 def sha256(p):

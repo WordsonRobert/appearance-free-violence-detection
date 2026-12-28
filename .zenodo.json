@@ -17,5 +17,12 @@
   "reproducibility",
   "domain generalization"
  ],
+ "related_identifiers": [
+  {
+   "relation": "isSupplementedBy",
+   "identifier": "https://doi.org/10.5281/zenodo.25705660",
+   "scheme": "url"
+  }
+ ],
  "notes": "Code license MIT; data/results CC-BY-4.0."
 }

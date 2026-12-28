@@ -7,23 +7,26 @@ Part A (CPU, < 10 min): clone the repository, fetch + verify the tables bundle, 
 Merkle root of the sealed predictions, rebuild every table/figure with `make results`, and check the rebuilt tables are
 byte-identical to the committed ones. Part B (GPU, T4, < 30 min): fetch the retrain bundle and retrain one CIGN-3D seed
 on RWF-2000 (selected configuration c3, seed 0), then compare its validation AUROC with the logged value and report its
-RWF-2000 test AUROC. Bundle locations are parameters (filled in at release time; private until the user approves).
+RWF-2000 test AUROC. Bundle locations are parameters: the Zenodo record in scripts/release_ids.py (D-058).
 """
 import json
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+from release_ids import PUBLIC_URL, RELEASE_TAG, zenodo_file  # noqa: E402
 
 CELLS = [
     ("md", "# Reviewer reproduction — appearance-free relational violence detection\n"
            "Part A rebuilds every table and figure from the released per-clip predictions on CPU (< 10 min). "
            "Part B retrains one CIGN-3D seed on a T4 GPU (< 30 min). Nothing here reads anything but released files; "
            "every check prints PASS/FAIL."),
-    ("code", "params", "# --- parameters (set at release time) ---\n"
-     "REPO_URL = 'https://github.com/WordsonRobert/appearance-free-violence-detection.git'  # release URL\n"
-     "REPO_REF = 'main'                                                 # release tag\n"
-     "TABLES_BUNDLE_URL = ''   # URL of gat_tables_bundle.tar.gz (or leave empty and upload the file to /content)\n"
-     "RETRAIN_BUNDLE_URL = ''  # URL of gat_retrain_bundle.tar.gz (Part B only)\n"
+    ("code", "params", "# --- parameters (release values; Zenodo DOI in README.md) ---\n"
+     f"REPO_URL = '{PUBLIC_URL}.git'\n"
+     f"REPO_REF = '{RELEASE_TAG}'\n"
+     f"TABLES_BUNDLE_URL = '{zenodo_file('gat_tables_bundle.tar.gz')}'  # or '' and upload the file to /content\n"
+     f"RETRAIN_BUNDLE_URL = '{zenodo_file('gat_retrain_bundle.tar.gz')}'  # Part B only\n"
      "WORK = '/content/gat'"),
     ("code", "a1_setup", "import os, subprocess, sys, hashlib, json\n"
      "def sh(c):\n    print('$', c); r = subprocess.run(c, shell=True, text=True); assert r.returncode == 0, c\n"
@@ -33,7 +36,7 @@ CELLS = [
      "os.environ['PYTHONPATH'] = WORK + '/src'; os.environ.pop('GATV_AGE_KEY', None)"),
     ("code", "a2_bundle", "def fetch(url, name):\n"
      "    dst = f'/content/{name}'\n"
-     "    if url and not os.path.exists(dst):\n        sh(f'curl -sSL -o {dst} {url}')\n"
+     "    if url and not os.path.exists(dst):\n        sh(f'curl -sSL -o {dst} \"{url}\"')\n"
      "    assert os.path.exists(dst), f'{name} missing: set its URL or upload it to /content'\n    return dst\n"
      "def sha256(p):\n    h = hashlib.sha256()\n    with open(p, 'rb') as f:\n"
      "        for b in iter(lambda: f.read(1 << 20), b''): h.update(b)\n    return h.hexdigest()\n"

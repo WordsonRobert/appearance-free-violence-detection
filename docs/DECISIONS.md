@@ -525,3 +525,15 @@ Cohen's kappa in kappa.json) are the raters' sheets and the main error-taxonomy 
 attempt (a 100-row CSV in the user's Downloads, 2026-12-28) was examined on request and is not used (the user deletes it).
 Note: the 200-item sample contains 2 clips drawn twice (RWF test clips appear in both the rwf and lodo:rwf2000 test sets;
 E0010/E0018, E0074/E0149); reported as a sampling note.
+
+## D-058 (2026-12-28) USER DECISIONS: licenses, public repository, public images
+The user let Claude choose the licenses: code MIT, results/derived data CC BY 4.0. Public release = a NEW repository
+built from the clean staged tree (scripts/prepare_public_release.py; fresh history, no internal files), placed at
+~/GIT_REPOS/appearance-free-violence-detection for the user to push (GitHub: WordsonRobert/appearance-free-violence-detection)
+and archive on Zenodo; the Docker images are made public. All experiments are complete before release.
+Addendum: per the user, the public repository lives at <local path> (exFAT; core.fileMode=false); the earlier copy in ~/GIT_REPOS is redundant (user may delete it).
+Addendum 2 (2026-12-28): the user created the Zenodo data deposit (draft, 5 files uploaded, md5 verified against the
+staged files) and reserved DOI 10.5281/zenodo.25705660 (record 25705660). Identifiers live in scripts/release_ids.py;
+the reviewer notebook now points at the public repo (ref v1.0.0) and the Zenodo file URLs; README/CITATION.cff carry the
+DOI; the root .zenodo.json of the public repo (software record) links to the data DOI (isSupplementedBy). Only the
+code-snapshot tarball in the deposit is rebuilt and replaced before the user publishes; the other 4 files are unchanged.
