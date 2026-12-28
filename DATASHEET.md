@@ -39,9 +39,9 @@ Reproducing the tables and figures of this study (`make results`) and the confir
 appearance-free violence detection. Not for identifying or profiling people.
 
 ## Distribution
-Private until the user approves a release (DECISION_POLICY: making any artifact public is a user decision). Raw videos
-are never included; each dataset is obtained from its source. RWF-2000 is treated as openly available and cited via its
-Kaggle copy (D-056).
+Code: https://github.com/WordsonRobert/appearance-free-violence-detection (MIT). Per-clip predictions, labels, manifests, release bundles and a code snapshot: Zenodo, DOI
+10.5281/zenodo.25705660 (CC BY 4.0, `LICENSE-DATA.md`). Raw videos are not included; each dataset is obtained from its source. RWF-2000:
+https://www.kaggle.com/datasets/vulamnguyen/rwf2000 (D-056).
 
 ## Maintenance
-Maintained by the author; every artifact is listed with its hash in the hash-chained ledger (ledger OK: 1513 entries, head 960edbf3bfc5e02160ef7b68d7d391abe8dd608c687c69d170b91d9738d3a962).
+Maintained by the author; every artifact is listed with its hash in the hash-chained ledger (ledger OK: 1515 entries, head 50318c2a429252440829f02e5a548d89c3ab7187d453a278210880abb76bd2b5).

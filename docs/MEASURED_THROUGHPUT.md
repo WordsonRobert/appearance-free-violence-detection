@@ -45,7 +45,7 @@ $ stat size delta over 30 s on RWF-2000._H9aTMjD.zip.part -> 1.17 MB/s (2026-12-
 
 ## Colab CU/hour rates
 
-See D-007: A100 high-RAM ≈ 12 CU/h (user-reported); L4 ≈ 1.7–1.9, T4 ≈ 1.2 CU/h (unverified blog estimates). Replace with measured values.
+See D-007: A100 high-RAM ≈ 12 CU/h (author-reported); L4 ≈ 1.7–1.9, T4 ≈ 1.2 CU/h (unverified blog estimates; measured Colab use is in the ledger).
 
 ## Extraction throughput (appended by code)
 

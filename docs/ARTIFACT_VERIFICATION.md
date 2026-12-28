@@ -18,14 +18,36 @@
 
 - full rebuild time: 271.03 s; tables identical: 11, different: 0
 
-## Release bundles (private until the user approves publication)
+## Release bundles (published on Zenodo, see the public-release section)
 
 - tables: release/gat_tables_bundle.tar.gz sha256 9360930fd46d1c3d79eb92621dd15689043b37b2da1f771c284849b465943e3a (23988242 bytes, 1644 files)
 - retrain: release/gat_retrain_bundle.tar.gz sha256 05e81539755cc800bb099209240317cb254404ca7374d53eec23f5b735f93e72 (330669492 bytes, 7 files)
 - Merkle root of sealed predictions: 70db3381682cf4fa6d554c3f78c19aa7bb42ced5f4eab85874abd82ed03581c2
 
-## Docker images (GitHub Actions run 52148711014; private GHCR packages)
+## Docker images (GitHub Actions run 52148711014; GHCR packages, public since 2026-12-28)
 
 - ghcr.io/wordsonrobert/gat-violence-cpu:18322c2331e07c73b485d140a79b2c05612c4c46 sha256:5d8045793db8fc3e3e95c41cf97fd529e5f7be2bc81e0d4c0835db3ffead3825
 - ghcr.io/wordsonrobert/gat-violence-gpu:18322c2331e07c73b485d140a79b2c05612c4c46 sha256:1b387aaa3021b9cff7860e78e8c578a011fb323573af97743b2ad86293f114d3
 - tests inside the CPU image: 165 passed, 6 skipped, 2 warnings
+
+## Public release: Zenodo record 25705660 (DOI 10.5281/zenodo.25705660) and https://github.com/WordsonRobert/appearance-free-violence-detection
+
+- Zenodo file .zenodo.json: md5:217d453d82f4484bbecc2bcb160ee618 | staged file md5:217d453d82f4484bbecc2bcb160ee618 -> MATCH
+- Zenodo file gat_retrain_bundle.tar.gz: md5:ba1be01d1905879216f96e0a80574e7d | staged file md5:ba1be01d1905879216f96e0a80574e7d -> MATCH
+- Zenodo file gat_tables_bundle.tar.gz: md5:9d1e02700340cc2df67a5e84b9c3a52e | staged file md5:9d1e02700340cc2df67a5e84b9c3a52e -> MATCH
+- Zenodo file gat_violence_public_repo.tar.gz: md5:ac36a855d9a66ab7097fad494c255435 | staged file md5:ac36a855d9a66ab7097fad494c255435 -> MATCH
+- Zenodo file release_manifest.json: md5:81e395fed98f70d830e57eef7fe063b1 | staged file md5:81e395fed98f70d830e57eef7fe063b1 -> MATCH
+- Docker workflow run 52237018241 (push, commit b56366afc398): success; cpu success, gpu success
+- Reviewer notebook from the public repo + Zenodo on Colab T4 (`results/audit/reviewer_public_colab_t4.log`, driver `results/audit/reviewer_driver_public.py`):
+  - cell 0: OK, 0 s
+  - cell 1: OK, 483 s
+  - cell 2: OK, 54 s
+  - cell 3: OK, 1 s
+  - cell 4: OK, 280 s
+  - cell 5: OK, 516 s
+  - cell 6: OK, 0 s
+  - bundle sha256 PASS
+  - Merkle root 70db3381682cf4fa6d554c3f78c19aa7bb42ced5f4eab85874abd82ed03581c2 PASS
+  - tables byte-identical to the committed ones: PASS
+  - validation AUROC: logged (c3, seed 0) 0.9336 | retrained 0.942081
+  - RWF-2000 test AUROC of the retrained seed: 0.9237

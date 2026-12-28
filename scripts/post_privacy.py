@@ -14,7 +14,7 @@ Probe: standardised multinomial logistic regression (C=1, fixed), 5-fold Stratif
 (seed 20261213); balanced accuracy (chance 0.25) and macro one-vs-rest AUROC on out-of-fold predictions.
 Clip sample: up to N decodable clips per dataset (seeded); no violence labels are used.
 Utility axis for the privacy-utility frontier: P2 (mean LODO AUROC) of the model from
-results/unblinded/confirmatory.json (P2_primary); the geometric-input and scene rows have no model -> utility n/a.
+results/unblinded/confirmatory_corrected.json (P2_primary; confirmatory per A-006); the geometric-input and scene rows have no model -> utility n/a.
 Writes results/post/privacy/{privacy.json, frontier.csv} and a ledger entry (kind post_privacy).
 """
 import argparse
@@ -167,7 +167,7 @@ def main():
     try:
         ids, groups = sample_clips(a.per_dataset)
         y = np.array([DATASETS.index(c.split(":")[0]) for c in ids])
-        conf = json.loads((ROOT / "results/unblinded/confirmatory.json").read_text())
+        conf = json.loads((ROOT / "results/unblinded/confirmatory_corrected.json").read_text())
         reps, meta = {}, {}
         reps["cign3d_penult"], meta["cign3d_penult"] = penultimate("cign3d", ids)
         reps["pgL4_penult"], meta["pgL4_penult"] = penultimate("pg-L4", ids)
@@ -181,7 +181,7 @@ def main():
         pd.DataFrame(rows).to_csv(OUT / "frontier.csv", index=False)
         out = {"label": "post hoc, exploratory (Family 4); after unblinding", "n_per_dataset": a.per_dataset,
                "probe": "StandardScaler + LogisticRegression(C=1), 5-fold StratifiedGroupKFold over dedup groups",
-               "results": res, "models": meta, "utility_source": "results/unblinded/confirmatory.json P2_primary",
+               "results": res, "models": meta, "utility_source": "results/unblinded/confirmatory_corrected.json P2_primary",
                "seconds": round(time.time() - st, 1)}
         (OUT / "privacy.json").write_text(json.dumps(out, indent=1))
     except BaseException as e:

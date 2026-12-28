@@ -519,10 +519,10 @@ Phase 6. Phase 6 is therefore built so that RWF-derived artifacts (per-clip pred
 caches) can be included in the release bundle. Raw videos are not part of the bundle (the reviewer obtains each dataset
 from its source). Making anything public remains a separate step that the user triggers explicitly (DECISION_POLICY RED).
 
-## D-057 (2026-12-28) USER DECISION: error-taxonomy main result = the two rater sheets
-The user confirmed that results/post/error_taxonomy/sheet_rater1.csv and sheet_rater2.csv (200 items, both complete;
-Cohen's kappa in kappa.json) are the raters' sheets and the main error-taxonomy result. A separate, incomplete personal
-attempt (a 100-row CSV in the user's Downloads, 2026-12-28) was examined on request and is not used (the user deletes it).
+## D-057 (2026-12-28) USER DECISION: error-taxonomy result = the two rater sheets
+results/post/error_taxonomy/sheet_rater1.csv and sheet_rater2.csv (200 items, both complete; Cohen's kappa in
+kappa.json) are the error-taxonomy result. The user confirmed both sheets were filled in by two human raters from the
+author's institution (IISER Kolkata), each working independently from the codebook (codebook.md).
 Note: the 200-item sample contains 2 clips drawn twice (RWF test clips appear in both the rwf and lodo:rwf2000 test sets;
 E0010/E0018, E0074/E0149); reported as a sampling note.
 
@@ -537,3 +537,17 @@ staged files) and reserved DOI 10.5281/zenodo.25705660 (record 25705660). Identi
 the reviewer notebook now points at the public repo (ref v1.0.0) and the Zenodo file URLs; README/CITATION.cff carry the
 DOI; the root .zenodo.json of the public repo (software record) links to the data DOI (isSupplementedBy). Only the
 code-snapshot tarball in the deposit is rebuilt and replaced before the user publishes; the other 4 files are unchanged.
+
+## D-059 (2026-12-28, after release v1.0.0) Corrections from the pre-paper review (user decisions)
+- F8 / T7 privacy frontier: scripts/post_privacy.py read P2 from the original unblinded file (pre-erratum D-054;
+  CIGN-3D 0.877). It now reads results/unblinded/confirmatory_corrected.json (A-006) and was rerun in full
+  (ledger kind post_privacy). Probe numbers are unchanged except pg-L4 (balanced accuracy 0.6375 -> 0.63625; AUROC
+  differs in the 5th decimal): its penultimate features were computed on CPU in the first run and on CUDA now (same
+  weights, params_sha256 unchanged; ~1e-7 float differences flip one of 1600 out-of-fold predictions).
+- T6: make_results read the extractor cost under a wrong key (empty column); fixed, extractor rows now shown. T6 is
+  titled "Compute cost"; no end-to-end efficiency advantage is claimed (the classifiers need detection, tracking and
+  pose extraction first). README no longer lists efficiency as an evaluation axis; MODEL_CARD states the limitation.
+- Error taxonomy: the user confirmed sheet_rater1/2 were filled in by two human raters from IISER Kolkata (D-057).
+- Public-facing documents: stale status wording replaced (DATA_PROVENANCE regenerated from configs/datasets.yaml with
+  the Kaggle sources incl. Hockey per D-020 and RWF-2000 per D-056; DATASHEET distribution; env/README; REFORMS;
+  ARTIFACT_VERIFICATION). PUBLIC_RELEASE_CHECKLIST.md and SESSION_README.md are internal and excluded from the public tree.

@@ -9,6 +9,7 @@ results/release_manifest.json (bundle hashes), the GitHub Actions docker run (vi
 import json
 import re
 import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -16,6 +17,38 @@ ROOT = Path(__file__).resolve().parents[1]
 
 def gh(*a):
     return subprocess.run(["gh", *a], cwd=ROOT, capture_output=True, text=True).stdout
+
+
+def public_release():
+    """Public release (D-058): Zenodo files vs staged files, public Docker run, reviewer notebook run from public URLs."""
+    import hashlib
+    import urllib.request
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from release_ids import DOI, PUBLIC_URL, ZENODO_RECORD
+    pub = ROOT / "results/audit/reviewer_public_colab_t4.log"
+    if not pub.exists():
+        return []
+    L = ["", f"## Public release: Zenodo record {ZENODO_RECORD} (DOI {DOI}) and {PUBLIC_URL}", ""]
+    rec = json.load(urllib.request.urlopen(f"https://zenodo.org/api/records/{ZENODO_RECORD}"))
+    staged = ROOT / "release/public_staging/zenodo"
+    for f in sorted(rec["files"], key=lambda f: f["key"]):
+        md5 = hashlib.md5((staged / f["key"]).read_bytes()).hexdigest() if (staged / f["key"]).exists() else None
+        L.append(f"- Zenodo file {f['key']}: {f['checksum']} | staged file md5:{md5} -> "
+                 f"{'MATCH' if f['checksum'] == f'md5:{md5}' else 'MISMATCH'}")
+    repo = PUBLIC_URL.split("github.com/")[1]
+    runs = json.loads(gh("run", "list", "-R", repo, "--workflow", "docker.yml", "--limit", "1", "--json",
+                         "databaseId,conclusion,headSha,event"))
+    for r in runs:
+        jobs = json.loads(gh("run", "view", str(r["databaseId"]), "-R", repo, "--json", "jobs"))["jobs"]
+        L.append(f"- Docker workflow run {r['databaseId']} ({r['event']}, commit {r['headSha'][:12]}): {r['conclusion']}; "
+                 + ", ".join(f"{j['name']} {j['conclusion']}" for j in jobs))
+    txt = pub.read_text()
+    L.append(f"- Reviewer notebook from the public repo + Zenodo on Colab T4 (`{pub.relative_to(ROOT)}`, driver "
+             "`results/audit/reviewer_driver_public.py`):")
+    L += [f"  - cell {n}: {s}, {t} s" for n, s, t in re.findall(r"===== CELL (\d+) (OK|FAILED) (\d+)s", txt)]
+    L += [f"  - {c.strip()}" for c in re.findall(r"^(.*(?:PASS|FAIL).*|validation AUROC.*|RWF-2000 test AUROC.*)$", txt,
+                                                re.M)]
+    return L
 
 
 def main():
@@ -38,12 +71,13 @@ def main():
     L += [f"- check: {c.strip()}" for c in checks] + [f"- {a.strip()}" for a in auc]
     L += ["", "## Clean clone + tables bundle, no private key, no CI cache (laptop CPU)", "",
           f"- full rebuild time: {noc_t[-1] if noc_t else 'n/a'} s; tables identical: {noc_same}, different: {noc_diff}",
-          "", "## Release bundles (private until the user approves publication)", ""]
+          "", "## Release bundles (published on Zenodo, see the public-release section)", ""]
     L += [f"- {k}: {v['bundle']} sha256 {v['sha256']} ({v['bytes']} bytes, {v['n_files']} files)"
           for k, v in man.items() if isinstance(v, dict) and "bundle" in v]
     L += [f"- Merkle root of sealed predictions: {man['merkle_root']}", "",
-          f"## Docker images (GitHub Actions run {rid}; private GHCR packages)", ""]
+          f"## Docker images (GitHub Actions run {rid}; GHCR packages, public since 2026-12-28)", ""]
     L += [f"- {i} {d}" for i, d in imgs] + [f"- tests inside the CPU image: {t}" for t in tests]
+    L += public_release()
     (ROOT / "docs/ARTIFACT_VERIFICATION.md").write_text("\n".join(L) + "\n")
     print("\n".join(L))
 

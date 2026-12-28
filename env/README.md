@@ -9,6 +9,6 @@
 | Reviewer image (CPU) / reviewer Colab | `env/release-requirements.txt` + `docker/Dockerfile` | fully pinned; torch 2.5.1 / torchvision 0.20.1 from the PyTorch CPU index, torch-geometric 2.6.1; base `python:3.11-slim` pinned by digest |
 | Retrain image (GPU) | `env/release-requirements.txt` + `docker/Dockerfile.gpu` | same pins, CUDA 12.4 torch wheels; base `nvidia/cuda:12.4.1-cudnn-runtime-ubuntu22.04` pinned by digest |
 
-Images are built by `.github/workflows/docker.yml` (manual dispatch or `v*` tags) and pushed to GHCR as private packages
+Images are built by `.github/workflows/docker.yml` (manual dispatch or `v*` tags) and pushed to GHCR as public packages
 (`ghcr.io/<owner>/gat-violence-cpu|gpu:<git sha>`); the build context excludes data/caches/runs/sealed/scratch/release
 (`.dockerignore`) — the release bundle is mounted at run time.

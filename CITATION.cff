@@ -6,9 +6,9 @@ authors:
     given-names: Wordson
     affiliation: "Indian Institute of Science Education and Research (IISER) Kolkata"
 date-released: 2026-12-28
-version: "v1.0.0"
+version: "v1.0.1"
 doi: "10.5281/zenodo.25705660"
 url: "https://doi.org/10.5281/zenodo.25705660"
 repository-code: "https://github.com/WordsonRobert/appearance-free-violence-detection"
 license: MIT
-commit: 1195ead676898c7ef6dba743ed362c5ffb3b7e3e
+commit: 96884f1c44767d2501f41fb602d046d30524d0b3

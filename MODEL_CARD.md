@@ -53,6 +53,9 @@ other datasets (RWF-2000 train/val, RLVS, Hockey Fight, SCVD), with group-aware 
 
 - G1 overlap (A-005): the pre-registered G1 framing gate used part of three LODO target sets (scored by two-source
   models); a G1-clean sensitivity analysis is reported next to the primary result.
+- Compute cost: the geometry classifiers are small (T6), but they need person detection, tracking and pose
+  extraction first, and those steps dominate the per-clip cost; no end-to-end efficiency advantage over the pixel
+  models is claimed.
 - Not run (budget): GVHMR world-grounded 3D (L6), R-flow, R-app, PoseC3D, CTR-GCN, the VideoMAE-B half of the variance
   decomposition (docs/LIMITATIONS.md).
 
@@ -62,5 +65,5 @@ H1 -0.073 (95% CI -0.097 to -0.053) vs -0.086 (95% CI -0.108 to -0.062); H2 -0.0
 0.8769 vs 0.8639. The corrected file is the confirmatory result (A-006).
 
 ## Error analysis
-Two independent raters coded a seeded sample of CIGN-3D test clips per confusion cell: Cohen's kappa
+Two independent human raters (IISER Kolkata) coded a seeded sample of CIGN-3D test clips per confusion cell: Cohen's kappa
 0.720, agreement 0.775 (n = 200; results/post/error_taxonomy).

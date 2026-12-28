@@ -2,11 +2,11 @@
 \begin{table}[t]
 \centering
 \small
-\caption{Efficiency (T6): parameters (M), GFLOPs per clip, CPU latency per clip (ms) of the classifiers; the perception-extractor costs are in the CSV.}
+\caption{Compute cost (T6): parameters (M), GFLOPs per clip and CPU latency per clip (ms) of the classifiers (batch of one, four CPU threads); extractor rows: median wall time per clip of the logged extraction runs (laptop pipeline, a different measurement setup). The geometry classifiers require the extractors, so no end-to-end efficiency comparison with the pixel models is made.}
 \label{tab:t6}
 \begin{tabular}{lrrr}
 \toprule
-Model & Params (M) & GFLOPs & CPU ms \\
+Model & Params (M) & GFLOPs & ms per clip \\
 \midrule
 \lbl{Ladder L1} & \resTsixPgLoneParams & \resTsixPgLoneGflops & \resTsixPgLoneMs \\
 \lbl{Ladder L2} & \resTsixPgLtwoParams & \resTsixPgLtwoGflops & \resTsixPgLtwoMs \\
@@ -23,6 +23,14 @@ Model & Params (M) & GFLOPs & CPU ms \\
 \lbl{X3D-S} & \resTsixXthreedSParams & \resTsixXthreedSGflops & \resTsixXthreedSMs \\
 \lbl{VideoMAE-B} & \resTsixVideomaeBParams & \resTsixVideomaeBGflops & \resTsixVideomaeBMs \\
 \lbl{ST-GCN++} & \resTsixStgcnppParams & -- & -- \\
+\lbl{Extractor: frames} &  &  & \resTsixExtExtractFramesMs \\
+\lbl{Extractor: det} &  &  & \resTsixExtExtractDetMs \\
+\lbl{Extractor: track} &  &  & \resTsixExtExtractTrackMs \\
+\lbl{Extractor: pose} &  &  & \resTsixExtExtractPoseMs \\
+\lbl{Extractor: lift3d} &  &  & \resTsixExtLiftthreedMs \\
+\lbl{Extractor: graph\_pg} &  &  & \resTsixExtGraphPgMs \\
+\lbl{Extractor: objfeat} &  &  & \resTsixExtObjfeatMs \\
+\lbl{Extractor: skel2d} &  &  & \resTsixExtSkeltwodMs \\
 \bottomrule
 \end{tabular}
 \par\smallskip\footnotesize FLOPs counting method: see flops\_note in results/post/t1\_t6/t6.json.

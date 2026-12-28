@@ -89,7 +89,7 @@ Research code for the rerun of "Graph Attention-Based Spatio-Temporal Modeling f
 Video" (Wordson Robert, IISER Kolkata). The violence classifier never sees pixels: it sees only geometry (boxes, 2D/3D
 keypoints, tracks, kinematics, contact) produced by frozen, publicly pretrained perception models. It is evaluated on
 in-domain accuracy (RWF-2000 official test), cross-dataset transfer (leave-one-dataset-out, LODO), shortcut
-resistance and privacy/efficiency, under a frozen statistical analysis plan (SAP).
+resistance and privacy (dataset-identity leakage), under a frozen statistical analysis plan (SAP).
 
 **Confirmatory result (A-006).** H1 (CIGN-3D vs the best equal-budget pixel model, {NAMES[comp]}, mean LODO AUROC):
 {ci(C['H1'])} — H1 {'passes' if C['H1']['passes'] else 'does not pass'}. H2 ({C['H2']['gatekeeping_status']}):
@@ -219,6 +219,9 @@ other datasets (RWF-2000 train/val, RLVS, Hockey Fight, SCVD), with group-aware 
 
 - G1 overlap (A-005): the pre-registered G1 framing gate used part of three LODO target sets (scored by two-source
   models); a G1-clean sensitivity analysis is reported next to the primary result.
+- Compute cost: the geometry classifiers are small (T6), but they need person detection, tracking and pose
+  extraction first, and those steps dominate the per-clip cost; no end-to-end efficiency advantage over the pixel
+  models is claimed.
 - Not run (budget): GVHMR world-grounded 3D (L6), R-flow, R-app, PoseC3D, CTR-GCN, the VideoMAE-B half of the variance
   decomposition (docs/LIMITATIONS.md).
 
@@ -228,7 +231,7 @@ H1 {ci(O['H1'])} vs {ci(C['H1'])}; H2 {ci(O['H2'])} vs {ci(C['H2'])}; CIGN-3D P2
 {O['P2_primary']['cign3d']['mean']:.4f} vs {p2['cign3d']:.4f}. The corrected file is the confirmatory result (A-006).
 
 ## Error analysis
-Two independent raters coded a seeded sample of CIGN-3D test clips per confusion cell: Cohen's kappa
+Two independent human raters (IISER Kolkata) coded a seeded sample of CIGN-3D test clips per confusion cell: Cohen's kappa
 {kap['kappa_overall']:.3f}, agreement {kap['percent_agreement']:.3f} (n = {kap['n_items']}; results/post/error_taxonomy).
 """
 
@@ -283,9 +286,9 @@ Reproducing the tables and figures of this study (`make results`) and the confir
 appearance-free violence detection. Not for identifying or profiling people.
 
 ## Distribution
-Private until the user approves a release (DECISION_POLICY: making any artifact public is a user decision). Raw videos
-are never included; each dataset is obtained from its source. RWF-2000 is treated as openly available and cited via its
-Kaggle copy (D-056).
+Code: {PUBLIC_URL} (MIT). Per-clip predictions, labels, manifests, release bundles and a code snapshot: Zenodo, DOI
+{DOI} (CC BY 4.0, `LICENSE-DATA.md`). Raw videos are not included; each dataset is obtained from its source. RWF-2000:
+https://www.kaggle.com/datasets/vulamnguyen/rwf2000 (D-056).
 
 ## Maintenance
 Maintained by the author; every artifact is listed with its hash in the hash-chained ledger ({ledger_head}).

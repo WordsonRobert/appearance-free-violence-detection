@@ -5,7 +5,7 @@ Research code for the rerun of "Graph Attention-Based Spatio-Temporal Modeling f
 Video" (Wordson Robert, IISER Kolkata). The violence classifier never sees pixels: it sees only geometry (boxes, 2D/3D
 keypoints, tracks, kinematics, contact) produced by frozen, publicly pretrained perception models. It is evaluated on
 in-domain accuracy (RWF-2000 official test), cross-dataset transfer (leave-one-dataset-out, LODO), shortcut
-resistance and privacy/efficiency, under a frozen statistical analysis plan (SAP).
+resistance and privacy (dataset-identity leakage), under a frozen statistical analysis plan (SAP).
 
 **Confirmatory result (A-006).** H1 (CIGN-3D vs the best equal-budget pixel model, VideoMAE-B, mean LODO AUROC):
 -0.086 (95% CI -0.108 to -0.062) — H1 does not pass. H2 (descriptive only: not a confirmatory test (H1 did not pass)):
@@ -47,7 +47,7 @@ P2 (mean LODO AUROC, seed-averaged scores) by model:
   (`results/sealed/merkle.json`); analysis code frozen at tag `pre-unblind` (commit b7f44a711ccf);
   `scripts/unblind.py` ran once (`UNBLINDED.lock`, `docs/UNBLINDING_LOG.md`).
 - Append-only, hash-chained ledger of every run (failed and killed runs included): `ledger/ledger.jsonl`
-  (ledger OK: 1513 entries, head 960edbf3bfc5e02160ef7b68d7d391abe8dd608c687c69d170b91d9738d3a962); verify with `python scripts/verify_ledger.py`.
+  (ledger OK: 1515 entries, head 50318c2a429252440829f02e5a548d89c3ab7187d453a278210880abb76bd2b5); verify with `python scripts/verify_ledger.py`.
 - Erratum D-054: the original unblinded file averaged the four tuning configurations of graph models; the corrected
   file (selected configuration, SAP §3) is the confirmatory result (A-006); both are kept and reported. H1 original
   -0.073 (95% CI -0.097 to -0.053); corrected -0.086 (95% CI -0.108 to -0.062).
@@ -56,7 +56,7 @@ P2 (mean LODO AUROC, seed-averaged scores) by model:
 
 ## Release and data
 
-- Code: https://github.com/WordsonRobert/appearance-free-violence-detection (release `v1.0.0`; code licence MIT, `LICENSE`).
+- Code: https://github.com/WordsonRobert/appearance-free-violence-detection (release `v1.0.1`; code licence MIT, `LICENSE`).
 - Reproduction bundles, release manifest and code snapshot: Zenodo, DOI [10.5281/zenodo.25705660](https://doi.org/10.5281/zenodo.25705660) (results and derived data
   licence CC BY 4.0, `LICENSE-DATA.md`).
 
@@ -89,4 +89,4 @@ Videos are not redistributed; obtain them from their sources.
   https://www.kaggle.com/datasets/toluwaniaremu/smartcity-cctv-violence-detection-dataset-scvd
 
 Counts and hashes: `docs/DATA_PROVENANCE.md`, `DATASHEET.md`. Model details and limitations: `MODEL_CARD.md`.
-Citation: `CITATION.cff`. Built from commit 1195ead67689.
+Citation: `CITATION.cff`. Built from commit 96884f1c4476.

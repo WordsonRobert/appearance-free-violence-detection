@@ -1,6 +1,6 @@
 """`make results`: regenerate every paper table T1-T9 and figure F1-F12 (v2 §E3, MASTER_PLAN 5.5) from logged
 artifacts only. Runs only after unblinding (UNBLINDED.lock). Nothing here is typed by hand: every number comes from
-results/unblinded/confirmatory.json, results/post/*, or sealed test predictions + labels.
+results/unblinded/confirmatory_corrected.json (A-006), results/post/*, or sealed test predictions + labels.
 
 python scripts/make_results.py [results_manifest.yaml]
 
@@ -8,7 +8,7 @@ Outputs: results/tables/<T>.tex + .csv, results/tables/macros.tex (\\res macros,
 artifact), results/figures/<F>.pdf + .png, results/tables/MANIFEST.json (output -> input hashes),
 results/tables/BUILD_REPORT.json (complete vs PENDING items), one ledger entry (kind make_results).
 Missing inputs never produce invented values: the table/figure is written as a PENDING placeholder and listed.
-Confirmatory status follows confirmatory.json (primary decides, A-005); Family-4 items are labelled exploratory.
+Confirmatory status follows confirmatory_corrected.json (A-006; primary decides, A-005); Family-4 items are labelled exploratory.
 Per-cell AUROC CIs: hierarchical bootstrap (vio.stats.bootstrap; dedup groups, 2000 replicates, seed 20261213),
 descriptive. P2 CIs: per-target bootstrap draws (same scheme, independent strata) averaged draw-wise.
 """
@@ -428,11 +428,16 @@ def t6(B):
                      B.book(k + ".ms", (v.get("cpu_latency_s") or np.nan) * 1e3, h, "{:.1f}")])
     ext = d.get("extractors", {})
     for e, v in ext.items():
-        val = v.get("median_s_per_clip") if isinstance(v, dict) else v
+        val = v.get("seconds_per_clip_median") if isinstance(v, dict) else v
         recs.append({"model": f"extractor:{e}", "median_s_per_clip": val})
-    tex = latex_table("Efficiency (T6): parameters (M), GFLOPs per clip, CPU latency per clip (ms) of the classifiers; "
-                      "the perception-extractor costs are in the CSV.", "tab:t6",
-                      ["Model", "Params (M)", "GFLOPs", "CPU ms"], rows, "FLOPs counting method: see flops\\_note in results/post/t1\\_t6/t6.json.")
+        rows.append([tex_escape("Extractor: " + e.replace("extract_", "")), "", "",
+                     B.book(f"tsix.ext.{e}.ms", (val if val is not None else np.nan) * 1e3, h, "{:.1f}")])
+    tex = latex_table("Compute cost (T6): parameters (M), GFLOPs per clip and CPU latency per clip (ms) of the "
+                      "classifiers (batch of one, four CPU threads); extractor rows: median wall time per clip of the logged "
+                      "extraction runs (laptop pipeline, a different measurement setup). The geometry classifiers "
+                      "require the extractors, so no end-to-end efficiency comparison with the pixel models is made.",
+                      "tab:t6", ["Model", "Params (M)", "GFLOPs", "ms per clip"], rows,
+                      "FLOPs counting method: see flops\\_note in results/post/t1\\_t6/t6.json.")
     B.table("T6", tex, pd.DataFrame(recs), [f])
 
 
@@ -833,23 +838,24 @@ def f9(B):
 
 def write_reforms():
     items = [
-        ("1 Study design: question, population, target", "docs/SAP.md §1; docs/plan/MASTER_PLAN.md"),
+        ("1 Study design: question, population, target", "docs/SAP.md §1"),
         ("2 Data provenance and licences", "docs/DATA_PROVENANCE.md"),
         ("3 Data splits, leakage and dedup", "docs/SAP.md §2; manifests/; results/audit/ledger_split_audit.json; A-001"),
         ("4 Preprocessing / feature extraction", "src/vio/extract/; docs/DECISIONS.md D-011..D-031"),
         ("5 Models and baselines, equal treatment", "docs/SAP.md §3; configs/tuning.yaml; results/audit/dg_parity.json"),
         ("6 Hyper-parameter selection on validation only", "scripts/plan_runs.py; docs/SAP_AMENDMENTS.md A-002/A-003"),
         ("7 Test-set sealing and single unblinding", "results/sealed/merkle.json; UNBLINDED.lock; docs/UNBLINDING_LOG.md"),
-        ("8 Metrics and uncertainty", "docs/SAP.md §6; results/unblinded/confirmatory.json"),
+        ("8 Metrics and uncertainty", "docs/SAP.md §6; results/unblinded/confirmatory_corrected.json (A-006)"),
         ("9 Multiplicity / gatekeeping", "docs/SAP.md §5; results/tables/T5.tex"),
         ("10 Pre-registration and deviations", "docs/SAP.md (tag SAP-v2.0); docs/SAP_AMENDMENTS.md; docs/DECISIONS.md"),
         ("11 Robustness / sensitivity analyses", "results/post/; A-005 G1-clean sensitivity"),
         ("12 Computational reproducibility", "env/*.lock; ledger/ledger.jsonl; scripts/verify_ledger.py"),
         ("13 Limitations", "docs/LIMITATIONS.md"),
-        ("14 Code and artifact availability", "TODO (Phase 6; not public without user approval)"),
+        ("14 Code and artifact availability", "README.md (reproduction: `make results`, colab/reviewer.ipynb, docker/); "
+                                               "MODEL_CARD.md; DATASHEET.md; CITATION.cff"),
     ]
-    txt = ["# REFORMS checklist (skeleton; generated by scripts/make_results.py)", "",
-           "Each item points to the repository artifact that answers it; TODO = not yet answered.", ""]
+    txt = ["# REFORMS checklist (generated by scripts/make_results.py)", "",
+           "Each item points to the repository artifact that answers it.", ""]
     txt += [f"- **{a}** — {b}" for a, b in items]
     (ROOT / "results/REFORMS_checklist.md").write_text("\n".join(txt) + "\n")
 
