@@ -15,7 +15,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from release_ids import PUBLIC_URL, RELEASE_TAG, zenodo_file  # noqa: E402
+from release_ids import BUNDLE_TAG, PUBLIC_URL, zenodo_file  # noqa: E402
 
 CELLS = [
     ("md", "# Reviewer reproduction — appearance-free relational violence detection\n"
@@ -24,7 +24,7 @@ CELLS = [
            "every check prints PASS/FAIL."),
     ("code", "params", "# --- parameters (release values; Zenodo DOI in README.md) ---\n"
      f"REPO_URL = '{PUBLIC_URL}.git'\n"
-     f"REPO_REF = '{RELEASE_TAG}'\n"
+     f"REPO_REF = '{BUNDLE_TAG}'\n"
      f"TABLES_BUNDLE_URL = '{zenodo_file('gat_tables_bundle.tar.gz')}'  # or '' and upload the file to /content\n"
      f"RETRAIN_BUNDLE_URL = '{zenodo_file('gat_retrain_bundle.tar.gz')}'  # Part B only\n"
      "WORK = '/content/gat'"),

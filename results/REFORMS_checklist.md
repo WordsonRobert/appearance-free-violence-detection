@@ -15,4 +15,4 @@ Each item points to the repository artifact that answers it.
 - **11 Robustness / sensitivity analyses** — results/post/; A-005 G1-clean sensitivity
 - **12 Computational reproducibility** — env/*.lock; ledger/ledger.jsonl; scripts/verify_ledger.py
 - **13 Limitations** — docs/LIMITATIONS.md
-- **14 Code and artifact availability** — README.md (reproduction: `make results`, colab/reviewer.ipynb, docker/); MODEL_CARD.md; DATASHEET.md; CITATION.cff; public release https://github.com/WordsonRobert/appearance-free-violence-detection and Zenodo DOI 10.5281/zenodo.25715950 (D-058)
+- **14 Code and artifact availability** — README.md (reproduction: `make results`, colab/reviewer.ipynb, docker/); MODEL_CARD.md; DATASHEET.md; CITATION.cff; public release https://github.com/WordsonRobert/appearance-free-violence-detection and Zenodo DOI 10.5281/zenodo.25705659 (D-058)

@@ -19,7 +19,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from vio.integrity.hashing import sha256_file  # noqa: E402
 
 sys.path.insert(0, str(ROOT / "scripts"))
-from release_ids import CONCEPT_DOI, DOI, DOI_URL, PUBLIC_URL, RELEASE_TAG  # noqa: E402
+from release_ids import CONCEPT_DOI, FROZEN, PAPER_TITLE, PUBLIC_URL, RELEASE_TAG  # noqa: E402
 
 LODO = ["lodo:rwf2000", "lodo:rlvs", "lodo:hockey", "lodo:scvd"]
 TARGET = {"lodo:rwf2000": "RWF-2000 test (LODO target)", "lodo:rlvs": "RLVS", "lodo:hockey": "Hockey Fight",
@@ -59,7 +59,8 @@ def main():
     man = J("results/tables/MANIFEST.json")
     ledger_head = sh(sys.executable, "scripts/verify_ledger.py").splitlines()[-1]
     head = sh("git", "rev-parse", "HEAD")
-    tags = {t: sh("git", "rev-list", "-n", "1", t) for t in ("SAP-v2.0", "pre-unblind")}
+    tags = {t: sh("git", "rev-list", "-n", "1", t) or c for t, c in FROZEN.items()}
+    ex = J("results/post/explore/exploratory.json")
     comp = C["H1"]["comparator"]
     p2 = {f: v["mean"] for f, v in C["P2_primary"].items()}
     rank = sorted(p2, key=lambda f: -p2[f])
@@ -67,6 +68,9 @@ def main():
     h2 = C["H2"]["bootstrap"]
     geo_better = [f for f in rank if f.startswith(("pg-", "cign", "deepsets")) and f != "cign3d" and p2[f] >= p2["cign3d"]]
     l45 = [r for r in C["Family3"]["contrasts"] if r["contrast"] == "pg-L4 -> pg-L5"][0]
+
+    def x3(k):
+        return f"{ex[k][0]:+.3f} [{ex[k][1]:+.3f}, {ex[k][2]:+.3f}]"
 
     def p2n(spec, fam="cign3d"):
         return sum(noise[spec][fam][p]["auroc"] for p in LODO) / len(LODO)
@@ -83,13 +87,13 @@ def main():
     lodo_rows = "\n".join(
         f"| {TARGET[p]} | {cell(C, 'cign3d', p)['auroc']:.4f} | {cell(C, comp, p)['auroc']:.4f} |" for p in LODO)
     README = f"""{gen}
-# Appearance-free relational violence detection — rerun with sealed, pre-registered evaluation
+# Cross-dataset transfer of appearance-free violence detection
 
-Research code for the rerun of "Graph Attention-Based Spatio-Temporal Modeling for Violence Detection in Surveillance
-Video" (Wordson Robert, IISER Kolkata). The violence classifier never sees pixels: it sees only geometry (boxes, 2D/3D
-keypoints, tracks, kinematics, contact) produced by frozen, publicly pretrained perception models. It is evaluated on
-in-domain accuracy (RWF-2000 official test), cross-dataset transfer (leave-one-dataset-out, LODO), shortcut
-resistance and privacy (dataset-identity leakage), under a frozen statistical analysis plan (SAP).
+Code, per-clip predictions and analyses for the paper "{PAPER_TITLE}"
+(Wordson Robert and C. Jerin Mahibha). The violence classifier never sees pixels: it sees only geometry (boxes, 2D/3D
+keypoints, tracks, kinematics, contact) produced by frozen, publicly pretrained perception models. It is compared with
+pixel models on the official RWF-2000 test set and under leave-one-dataset-out (LODO) transfer over RWF-2000, RLVS,
+Hockey Fight and SCVD, under a statistical analysis plan (SAP) frozen before the test labels were opened.
 
 **Confirmatory result (A-006).** H1 (CIGN-3D vs the best equal-budget pixel model, {NAMES[comp]}, mean LODO AUROC):
 {ci(C['H1'])} — H1 {'passes' if C['H1']['passes'] else 'does not pass'}. H2 ({C['H2']['gatekeeping_status']}):
@@ -105,6 +109,26 @@ P2 (mean LODO AUROC, seed-averaged scores) by model:
 | model | P2 |
 |---|---|
 {p2_lines}
+
+## What limits transfer (exploratory, D-060)
+
+Post hoc analyses of the released predictions, by `scripts/post_explore.py`
+(`results/post/explore/exploratory.json`). Differences in AUROC with 95% intervals:
+
+| comparison under LODO transfer | difference |
+|---|---|
+| CIGN-3D - VideoMAE-B, clips in which people are detected | {x3("gap_found_mean")} |
+| CIGN-3D - VideoMAE-B, without SCVD | {x3("gap_three_mean")} |
+| CIGN-3D - VideoMAE-B, SCVD only | {x3("gap_all_scvd")} |
+| X3D-S - MobileNetV2-BiLSTM (video vs image pretraining) | {x3("x3d_minus_mnv2")} |
+| VideoMAE-B - MobileNetV2-BiLSTM (video vs image pretraining) | {x3("vmae_minus_mnv2")} |
+| CIGN-3D - Ladder L2 (everything beyond tracks and 17 joints) | {x3("cign_minus_ltwo")} |
+| adding CIGN-3D to MobileNetV2-BiLSTM | {x3("fuse_minus_mnv2_bilstm")} |
+| adding CIGN-3D to VideoMAE-B | {x3("fuse_minus_videomae_b")} |
+
+Labels can be predicted from container metadata alone (duration, frame count, frame rate, resolution; grouped
+cross-validation): AUROC {ex["meta_rlvs"][0]:.3f} on RLVS and {ex["meta_scvd"][0]:.3f} on SCVD. On SCVD, clip duration alone gives
+{ex["dur_scvd"][0]:.3f}.
 
 ## Integrity
 
@@ -124,13 +148,16 @@ P2 (mean LODO AUROC, seed-averaged scores) by model:
 ## Release and data
 
 - Code: {PUBLIC_URL} (release `{RELEASE_TAG}`; code licence MIT, `LICENSE`).
-- Reproduction bundles, release manifest and code snapshot of `{RELEASE_TAG}`: Zenodo, DOI [{DOI}]({DOI_URL}); all
-  versions: [{CONCEPT_DOI}](https://doi.org/{CONCEPT_DOI}) (results and derived data licence CC BY 4.0, `LICENSE-DATA.md`).
+- Reproduction bundles, release manifest and code snapshots: Zenodo, DOI [{CONCEPT_DOI}](https://doi.org/{CONCEPT_DOI})
+  (resolves to the latest version; results and derived data licence CC BY 4.0, `LICENSE-DATA.md`).
 
 ## Reproduce
 
 - **All tables and figures (one command):** `make results` (verifies the ledger, then rebuilds T1-T9 and F1-F12 from
   the released predictions into `results/tables` and `results/figures`).
+- **Exploratory analyses:** extract `gat_tables_bundle.tar.gz` from Zenodo into the repository root, then
+  `PYTHONPATH=src python scripts/post_explore.py`.
+- **Figures and tables of the paper:** `paper/README.md`.
 - **Reviewer notebook:** `colab/reviewer.ipynb` (CPU rebuild of every table from the release bundle; optional
   retraining of one CIGN-3D seed on a T4).
 - **Docker:** images and instructions in `docker/`.
@@ -142,7 +169,8 @@ P2 (mean LODO AUROC, seed-averaged scores) by model:
 
 `src/vio/` package (data, extract, graphs, models, train, eval, stats, integrity) · `scripts/` command-line entry points
 · `configs/` · `manifests/` clip manifests, dedup groups, frozen splits · `ledger/` · `results/` generated tables,
-figures, audits, post-hoc analyses · `docs/` SAP, amendments, decisions, provenance, limitations · `colab/` · `tests/`.
+figures, audits, post-hoc analyses · `docs/` SAP, amendments, decisions, provenance, limitations · `paper/` figures and tables of the paper ·
+`colab/` · `tests/`.
 
 ## Datasets
 
@@ -208,8 +236,11 @@ other datasets (RWF-2000 train/val, RLVS, Hockey Fight, SCVD), with group-aware 
 |---|---|---|---|
 {chr(10).join(det_lines)}
 
-- Keypoint dropout: 10% of keypoints dropped changes RWF test AUROC from {noise_rwf_clean:.3f} to {noise_rwf_drop:.3f};
-  P2 from {p2n('none'):.3f} to {p2n('dropout:0.1'):.3f} (results/post/noise_curves).
+- Perturbed perception under transfer (D-060): displacing 40% of keypoints by 0.1 person heights changes P2 by
+  {x3("jitter_cign_mean")}; raising the detector threshold from 0.25 to 0.6 changes it by {x3("conf_cign_mean")}.
+- The `dropout` setting of results/post/noise_curves sets keypoint coordinates and scores to zero, which places the
+  joint at the image corner. It is a stress test with gross outliers, not a model of absent joints: at 10% of keypoints
+  the RWF test AUROC changes from {noise_rwf_clean:.3f} to {noise_rwf_drop:.3f} and P2 from {p2n('none'):.3f} to {p2n('dropout:0.1'):.3f}.
 - Conformal false-alarm control (target 5 alarms per camera-hour, CRC on source negatives) breaks under dataset
   shift (results/post/conformal):
 
@@ -252,7 +283,7 @@ Two independent human raters (IISER Kolkata) coded a seeded sample of CIGN-3D te
 # Datasheet — derived artifacts of the appearance-free violence-detection rerun
 
 ## Motivation
-Built to evaluate appearance-free relational violence detection with sealed, pre-registered evaluation (SAP v2.0).
+Built to evaluate the cross-dataset transfer of appearance-free violence detection under a frozen analysis plan (SAP v2.0).
 Created by Wordson Robert (IISER Kolkata).
 
 ## Composition
@@ -287,7 +318,7 @@ appearance-free violence detection. Not for identifying or profiling people.
 
 ## Distribution
 Code: {PUBLIC_URL} (MIT). Per-clip predictions, labels, manifests, release bundles and a code snapshot: Zenodo, DOI
-{DOI} (CC BY 4.0, `LICENSE-DATA.md`). Raw videos are not included; each dataset is obtained from its source. RWF-2000:
+{CONCEPT_DOI} (CC BY 4.0, `LICENSE-DATA.md`). Raw videos are not included; each dataset is obtained from its source. RWF-2000:
 https://www.kaggle.com/datasets/vulamnguyen/rwf2000 (D-056).
 
 ## Maintenance
@@ -296,23 +327,20 @@ Maintained by the author; every artifact is listed with its hash in the hash-cha
 
     CITATION = f"""cff-version: 1.2.0
 message: "If you use this code or these artifacts, please cite them as below."
-title: "Appearance-free relational violence detection: rerun with sealed, pre-registered evaluation"
+title: "Code, predictions and analyses for: {PAPER_TITLE}"
 authors:
   - family-names: Robert
     given-names: Wordson
     affiliation: "Indian Institute of Science Education and Research (IISER) Kolkata"
 date-released: {today}
 version: "{RELEASE_TAG}"
-doi: "{DOI}"
-url: "{DOI_URL}"
+doi: "{CONCEPT_DOI}"
+url: "https://doi.org/{CONCEPT_DOI}"
 repository-code: "{PUBLIC_URL}"
 identifiers:
   - type: doi
-    value: "{DOI}"
-    description: "Zenodo record of release {RELEASE_TAG}"
-  - type: doi
     value: "{CONCEPT_DOI}"
-    description: "Zenodo concept DOI (all versions)"
+    description: "Zenodo concept DOI (all versions; resolves to the latest)"
 license: MIT
 commit: {head}
 """
@@ -323,7 +351,7 @@ commit: {head}
     r = ref.read_text()
     prefix = "- **14 Code and artifact availability** — "
     new = (prefix + "README.md (reproduction: `make results`, colab/reviewer.ipynb, docker/); MODEL_CARD.md; "
-           f"DATASHEET.md; CITATION.cff; public release {PUBLIC_URL} and Zenodo DOI {DOI} (D-058)")
+           f"DATASHEET.md; CITATION.cff; public release {PUBLIC_URL} and Zenodo DOI {CONCEPT_DOI} (D-058)")
     lines = [new if ln.startswith(prefix) else ln for ln in r.splitlines()]
     ref.write_text("\n".join(lines) + ("\n" if r.endswith("\n") else ""))
     print(json.dumps({n: {"bytes": len(t.encode()), "sha256": sha256_file(ROOT / n)[:16]} for n, t in files.items()}

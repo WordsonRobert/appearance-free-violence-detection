@@ -560,3 +560,23 @@ Addendum (2026-12-28): Zenodo v1.0.1 published by the user: DOI 10.5281/zenodo.2
 docs/ARTIFACT_VERIFICATION.md). The exact published set is kept in release/zenodo_published/v1.0.1/ (Drive backup).
 scripts/release_ids.py now points to record 25715950; README/CITATION.cff cite it plus the concept DOI. The reviewer
 notebook still clones tag v1.0.1 (identical code and results; only these citation lines differ on main).
+
+## D-060 (2026-12-31, after release v1.0.1) Exploratory analyses for the revised paper; two corrected readings
+- `scripts/post_explore.py` (ledger kind post_explore; `results/post/explore/exploratory.json`) adds analyses defined after
+  unblinding and labelled exploratory: the transfer gap on clips with and without detected people, SCVD subsets (armed,
+  unarmed, 3-6 s, same person count), video against image pretraining, late fusion, ladder contrasts under transfer,
+  perturbed perception, and label prediction from container metadata. It reads released predictions only; no video model
+  was trained. The script stops unless it reproduces the confirmatory H1 estimate.
+- Two runs are in the ledger. In the first, the metadata classifier was fitted without class balancing. On Hockey Fight,
+  where the metadata are almost constant, it returned the training-fold prevalence, which is anti-correlated with the
+  test fold, and the pooled AUROC fell below 0.5. The second run uses class-balanced fitting and is the one reported. Only the four
+  `meta_*` entries differ between the runs.
+- Corrected reading, keypoint `dropout` (results/post/noise_curves): the setting writes zeros into coordinates and scores,
+  which places the joint at the image corner. It is not evidence about absent joints. MODEL_CARD now says so and reports
+  jitter and the detector threshold instead. The numbers are unchanged.
+- Corrected reading, attention (results/post/interpretability): removing the person-frames with the highest attention lowers
+  the CIGN-3D score more slowly than removing random ones (deletion), whereas inserting them first raises it faster
+  than random (insertion). Attention is therefore not presented as an explanation of the decision.
+- Public documents: title of the revised paper; "sealed evaluation under a frozen analysis plan" replaces
+  "pre-registered", because the plan was frozen in version control and not deposited in a public registry. README and
+  CITATION.cff cite the concept DOI, which resolves to the latest Zenodo version. `paper/` regenerates the figures, tables and numbers.

@@ -1,5 +1,5 @@
 {
- "title": "Appearance-free relational violence detection: code and audit trail",
+ "title": "Cross-dataset transfer of appearance-free violence detection: code",
  "upload_type": "software",
  "creators": [
   {
@@ -7,23 +7,24 @@
    "affiliation": "IISER Kolkata"
   }
  ],
- "description": "Pre-registered rerun of geometry-only (boxes, 2D/3D keypoints, tracks) violence detection with sealed test predictions (committed Merkle root), hash-chained run ledger, and reviewer reproduction bundles. H1 comparator: videomae_b. See README.md.",
+ "description": "Supplementary material for the paper \"How Far Can Geometry Go? Cross-Dataset Transfer of Appearance-Free Violence Detection\" (Wordson Robert and C. Jerin Mahibha). Code for geometry-only violence detection (boxes, 2D/3D keypoints, tracks), pixel baselines and leave-one-dataset-out transfer over RWF-2000, RLVS, Hockey Fight and SCVD, with the frozen analysis plan, the hash-chained run ledger, all result tables and the exploratory analyses. See README.md.",
  "license": "mit",
  "keywords": [
   "violence detection",
+  "skeleton-based action recognition",
+  "cross-dataset transfer",
+  "domain generalization",
   "graph neural networks",
-  "pose",
-  "pre-registration",
-  "reproducibility",
-  "domain generalization"
+  "human pose",
+  "reproducibility"
  ],
  "related_identifiers": [
   {
    "relation": "isSupplementedBy",
-   "identifier": "https://doi.org/10.5281/zenodo.25715950",
+   "identifier": "https://doi.org/10.5281/zenodo.25705659",
    "scheme": "url"
   }
  ],
- "version": "v1.0.1",
+ "version": "v1.1.0",
  "notes": "Code license MIT; data/results CC-BY-4.0."
 }

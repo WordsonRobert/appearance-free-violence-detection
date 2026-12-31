@@ -1,21 +1,18 @@
 cff-version: 1.2.0
 message: "If you use this code or these artifacts, please cite them as below."
-title: "Appearance-free relational violence detection: rerun with sealed, pre-registered evaluation"
+title: "Code, predictions and analyses for: How Far Can Geometry Go? Cross-Dataset Transfer of Appearance-Free Violence Detection"
 authors:
   - family-names: Robert
     given-names: Wordson
     affiliation: "Indian Institute of Science Education and Research (IISER) Kolkata"
-date-released: 2026-12-28
-version: "v1.0.1"
-doi: "10.5281/zenodo.25715950"
-url: "https://doi.org/10.5281/zenodo.25715950"
+date-released: 2026-12-31
+version: "v1.1.0"
+doi: "10.5281/zenodo.25705659"
+url: "https://doi.org/10.5281/zenodo.25705659"
 repository-code: "https://github.com/WordsonRobert/appearance-free-violence-detection"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25715950"
-    description: "Zenodo record of release v1.0.1"
-  - type: doi
     value: "10.5281/zenodo.25705659"
-    description: "Zenodo concept DOI (all versions)"
+    description: "Zenodo concept DOI (all versions; resolves to the latest)"
 license: MIT
-commit: e88438e4ff1334f73ccd662f4157e65b05ba379e
+commit: 4b12e5a2058e594d3ce4442cc21db9868492d152
